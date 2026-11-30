@@ -1,6 +1,6 @@
 {
- "generated_at": "30/11/2026 14:55 น.",
- "count": 6545,
+ "generated_at": "30/11/2026 16:04 น.",
+ "count": 6549,
  "records": [
   {
    "id": "1",
@@ -91631,6 +91631,62 @@
    "notes": "ส่งเอกสาร Non-PO ให้พี่โก้ค่ะ (เอกสารจาก N'Bank, K.Koy & BeeB- Turtle 23)",
    "shift": "บ่าย",
    "submitted": "46356.4600231481"
+  },
+  {
+   "id": "6715",
+   "date": "2026-11-30",
+   "dept": "Operation",
+   "requester": "Wassana",
+   "phone": "021808984",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P'Koko",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสารส่งมอบงาน",
+   "shift": "บ่าย",
+   "submitted": "46356.6442939815"
+  },
+  {
+   "id": "6716",
+   "date": "2026-11-30",
+   "dept": "Project Development",
+   "requester": "Ky",
+   "phone": "0659657846",
+   "task": "ส่งเอกสาร",
+   "loc": "Others",
+   "contact": "P'Koko",
+   "contact_phone": "-",
+   "notes": "-",
+   "shift": "บ่าย",
+   "submitted": "46353.5652893519"
+  },
+  {
+   "id": "6717",
+   "date": "2026-11-30",
+   "dept": "Business Strategy",
+   "requester": "N'PJ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P'KoKo-BCAF",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสารให้พี่โก้ค่ะ",
+   "shift": "บ่าย",
+   "submitted": "46356.6195601852"
+  },
+  {
+   "id": "6718",
+   "date": "2026-11-30",
+   "dept": "Operation",
+   "requester": "K. Nan",
+   "phone": "0935249451",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Khun Ying",
+   "contact_phone": "xxx",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46356.6648032407"
   }
  ]
 }
