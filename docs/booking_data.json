@@ -1,6 +1,6 @@
 {
- "generated_at": "30/11/2026 11:16 น.",
- "count": 6538,
+ "generated_at": "30/11/2026 14:55 น.",
+ "count": 6545,
  "records": [
   {
    "id": "1",
@@ -91533,6 +91533,104 @@
    "notes": "ส่งเอกสาร Non-PO ให้พี่โก้ 3 ชุดค่ะ",
    "shift": "เช้า",
    "submitted": "46356.4590162037"
+  },
+  {
+   "id": "6708",
+   "date": "2026-11-30",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 #2260",
+   "notes": "Petty Cash RCS",
+   "shift": "บ่าย",
+   "submitted": "46356.5501851852"
+  },
+  {
+   "id": "6709",
+   "date": "2026-11-30",
+   "dept": "Procurement",
+   "requester": "๋JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ Few",
+   "contact_phone": "02-080 1000 # 2263",
+   "notes": "Petty Cash Alpea",
+   "shift": "บ่าย",
+   "submitted": "46356.5542592593"
+  },
+  {
+   "id": "6710",
+   "date": "2026-11-30",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "แนน",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46356.5630671296"
+  },
+  {
+   "id": "6711",
+   "date": "2026-11-30",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46356.5647106481"
+  },
+  {
+   "id": "6712",
+   "date": "2026-11-30",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ ปุ้ย",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46356.5651041667"
+  },
+  {
+   "id": "6713",
+   "date": "2026-11-30",
+   "dept": "Finance",
+   "requester": "ตรีธนา (กอล์ฟ)",
+   "phone": "084-155-5758",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณหญิง BCAF",
+   "contact_phone": "084-155-5758",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46356.5839236111"
+  },
+  {
+   "id": "6714",
+   "date": "2026-11-30",
+   "dept": "Executive",
+   "requester": "BeeB-Turtle 23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P'KoKo-BCAF",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสาร Non-PO ให้พี่โก้ค่ะ (เอกสารจาก N'Bank, K.Koy & BeeB- Turtle 23)",
+   "shift": "บ่าย",
+   "submitted": "46356.4600231481"
   }
  ]
 }
