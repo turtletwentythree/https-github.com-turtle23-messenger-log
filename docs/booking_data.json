@@ -1,6 +1,6 @@
 {
- "generated_at": "01/12/2026 11:02 น.",
- "count": 6564,
+ "generated_at": "01/12/2026 11:10 น.",
+ "count": 6565,
  "records": [
   {
    "id": "1",
@@ -91897,6 +91897,20 @@
    "notes": "non po",
    "shift": "เช้า",
    "submitted": "46357.4069212963"
+  },
+  {
+   "id": "6734",
+   "date": "2026-12-01",
+   "dept": "Marketing",
+   "requester": "DA",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "เช้า",
+   "submitted": "46357.4608217593"
   }
  ]
 }
