@@ -1,6 +1,6 @@
 {
- "generated_at": "01/12/2026 14:23 น.",
- "count": 6575,
+ "generated_at": "01/12/2026 18:03 น.",
+ "count": 6576,
  "records": [
   {
    "id": "1",
@@ -91802,7 +91802,7 @@
   },
   {
    "id": "6727",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "dept": "Procurement",
    "requester": "JC",
    "phone": "02-180 8974",
@@ -92051,6 +92051,20 @@
    "notes": "ลงนามต่อใบอนุญาตละโว้ย",
    "shift": "บ่าย",
    "submitted": "46357.5912962963"
+  },
+  {
+   "id": "6745",
+   "date": "2026-12-03",
+   "dept": "Marketing",
+   "requester": "โบ",
+   "phone": "0624292244",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "-",
+   "contact_phone": "-",
+   "notes": "Wine Menu",
+   "shift": "เช้า",
+   "submitted": "46357.618912037"
   }
  ]
 }
