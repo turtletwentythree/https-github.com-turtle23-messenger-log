@@ -1,6 +1,6 @@
 {
- "generated_at": "01/12/2026 11:10 น.",
- "count": 6565,
+ "generated_at": "01/12/2026 14:08 น.",
+ "count": 6573,
  "records": [
   {
    "id": "1",
@@ -91911,6 +91911,118 @@
    "notes": "non po",
    "shift": "เช้า",
    "submitted": "46357.4608217593"
+  },
+  {
+   "id": "6735",
+   "date": "2026-12-01",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 #2260",
+   "notes": "Inv. RCS",
+   "shift": "บ่าย",
+   "submitted": "46357.489212963"
+  },
+  {
+   "id": "6736",
+   "date": "2026-12-01",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P MINT",
+   "contact_phone": "-",
+   "notes": "SCB",
+   "shift": "บ่าย",
+   "submitted": "46357.4647569444"
+  },
+  {
+   "id": "6737",
+   "date": "2026-12-01",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying BCAF",
+   "contact_phone": "-",
+   "notes": "SCB",
+   "shift": "บ่าย",
+   "submitted": "46357.5004398148"
+  },
+  {
+   "id": "6738",
+   "date": "2026-12-02",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Marlo &1749 ถ.จันทร์เก่า",
+   "contact": "Marlo",
+   "contact_phone": "-",
+   "notes": "รับตารางงานของพีีบี คนขับรถ",
+   "shift": "เช้า",
+   "submitted": "46357.502349537"
+  },
+  {
+   "id": "6739",
+   "date": "2026-12-01",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P อ้ออม",
+   "contact_phone": "-",
+   "notes": "ณ์ฮ ฌฑ",
+   "shift": "บ่าย",
+   "submitted": "46357.5668171296"
+  },
+  {
+   "id": "6740",
+   "date": "2026-12-01",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เฟิร์ส",
+   "contact_phone": "-",
+   "notes": "cah,lj'8no",
+   "shift": "บ่าย",
+   "submitted": "46357.5689583333"
+  },
+  {
+   "id": "6741",
+   "date": "2026-12-01",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P ปุ้ย",
+   "contact_phone": "-",
+   "notes": "INV GR BK FSQ",
+   "shift": "บ่าย",
+   "submitted": "46357.5695138889"
+  },
+  {
+   "id": "6742",
+   "date": "2026-12-01",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46357.5703240741"
   }
  ]
 }
