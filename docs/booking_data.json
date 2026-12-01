@@ -1,6 +1,6 @@
 {
- "generated_at": "01/12/2026 14:08 น.",
- "count": 6573,
+ "generated_at": "01/12/2026 14:23 น.",
+ "count": 6575,
  "records": [
   {
    "id": "1",
@@ -92023,6 +92023,34 @@
    "notes": "INV GR",
    "shift": "บ่าย",
    "submitted": "46357.5703240741"
+  },
+  {
+   "id": "6743",
+   "date": "2026-12-01",
+   "dept": "Human Resources",
+   "requester": "Pare",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "chef simone",
+   "contact_phone": "-",
+   "notes": "เอกสารซองสีขาว",
+   "shift": "บ่าย",
+   "submitted": "46357.5755902778"
+  },
+  {
+   "id": "6744",
+   "date": "2026-12-01",
+   "dept": "Executive",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.maysa",
+   "contact_phone": "-",
+   "notes": "ลงนามต่อใบอนุญาตละโว้ย",
+   "shift": "บ่าย",
+   "submitted": "46357.5912962963"
   }
  ]
 }
