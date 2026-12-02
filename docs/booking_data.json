@@ -1,6 +1,6 @@
 {
- "generated_at": "02/12/2026 14:42 น.",
- "count": 6600,
+ "generated_at": "02/12/2026 14:43 น.",
+ "count": 6601,
  "records": [
   {
    "id": "1",
@@ -92401,6 +92401,20 @@
    "notes": "petty cash Lawoi",
    "shift": "บ่าย",
    "submitted": "46358.6039699074"
+  },
+  {
+   "id": "6770",
+   "date": "2026-12-02",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46358.612025463"
   }
  ]
 }
