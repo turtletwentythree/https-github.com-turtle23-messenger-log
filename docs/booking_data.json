@@ -1,6 +1,6 @@
 {
- "generated_at": "02/12/2026 14:21 น.",
- "count": 6598,
+ "generated_at": "02/12/2026 14:42 น.",
+ "count": 6600,
  "records": [
   {
    "id": "1",
@@ -92373,6 +92373,34 @@
    "notes": "เอกสารขาดลายเซ็นรับสินค้า แสงนำส่อง",
    "shift": "บ่าย",
    "submitted": "46358.5851851852"
+  },
+  {
+   "id": "6768",
+   "date": "2026-12-02",
+   "dept": "Operation",
+   "requester": "Koy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Legal",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46358.4992013889"
+  },
+  {
+   "id": "6769",
+   "date": "2026-12-02",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying Bcaf",
+   "contact_phone": "-",
+   "notes": "petty cash Lawoi",
+   "shift": "บ่าย",
+   "submitted": "46358.6039699074"
   }
  ]
 }
