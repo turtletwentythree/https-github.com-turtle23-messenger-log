@@ -1,6 +1,6 @@
 {
- "generated_at": "02/12/2026 10:55 น.",
- "count": 6585,
+ "generated_at": "02/12/2026 11:03 น.",
+ "count": 6588,
  "records": [
   {
    "id": "1",
@@ -92191,6 +92191,48 @@
    "notes": "non po ตัวจริง",
    "shift": "เช้า",
    "submitted": "46358.4173726852"
+  },
+  {
+   "id": "6755",
+   "date": "2026-12-02",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "021808975",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "เช้า",
+   "submitted": "46358.4547453704"
+  },
+  {
+   "id": "6756",
+   "date": "2026-12-02",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.มน",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามคุณบุ๋ม",
+   "shift": "เช้า",
+   "submitted": "46358.4221759259"
+  },
+  {
+   "id": "6757",
+   "date": "2026-12-02",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "021808975",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K'Pui BCAF",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "เช้า",
+   "submitted": "46358.4551157407"
   }
  ]
 }
