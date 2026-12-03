@@ -1,6 +1,6 @@
 {
- "generated_at": "03/12/2026 10:12 น.",
- "count": 6620,
+ "generated_at": "03/12/2026 10:18 น.",
+ "count": 6622,
  "records": [
   {
    "id": "1",
@@ -92681,6 +92681,34 @@
    "notes": "Memo Alpea",
    "shift": "เช้า",
    "submitted": "46359.4101736111"
+  },
+  {
+   "id": "6790",
+   "date": "2026-12-03",
+   "dept": "Operation",
+   "requester": "koy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Achi",
+   "contact_phone": "-",
+   "notes": "kinn1 reimbursment",
+   "shift": "เช้า",
+   "submitted": "46359.4031481482"
+  },
+  {
+   "id": "6791",
+   "date": "2026-12-03",
+   "dept": "Operation",
+   "requester": "k.nant23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "k.ying",
+   "contact_phone": "-",
+   "notes": "cash advance alpea",
+   "shift": "เช้า",
+   "submitted": "46359.4242939815"
   }
  ]
 }
