@@ -1,6 +1,6 @@
 {
- "generated_at": "03/12/2026 10:18 น.",
- "count": 6622,
+ "generated_at": "03/12/2026 10:46 น.",
+ "count": 6621,
  "records": [
   {
    "id": "1",
@@ -91801,20 +91801,6 @@
    "submitted": "46357.3746180556"
   },
   {
-   "id": "6727",
-   "date": "2026-12-02",
-   "dept": "Procurement",
-   "requester": "JC",
-   "phone": "02-180 8974",
-   "task": "ส่งเอกสาร",
-   "loc": "Alpea",
-   "contact": "คุณ ณัชชา",
-   "contact_phone": "02-180 8974",
-   "notes": "สรุปใบสั่งซื้อเพื่อการเซ็นอนุมัติ",
-   "shift": "บ่าย",
-   "submitted": "46357.3751157407"
-  },
-  {
    "id": "6728",
    "date": "2026-12-01",
    "dept": "Finance",
@@ -91955,20 +91941,6 @@
    "submitted": "46357.5004398148"
   },
   {
-   "id": "6738",
-   "date": "2026-12-02",
-   "dept": "Executive",
-   "requester": "BeeB",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "Marlo &1749 ถ.จันทร์เก่า",
-   "contact": "Marlo",
-   "contact_phone": "-",
-   "notes": "รับตารางงานของพีีบี คนขับรถ",
-   "shift": "เช้า",
-   "submitted": "46357.502349537"
-  },
-  {
    "id": "6739",
    "date": "2026-12-01",
    "dept": "Procurement",
@@ -92053,18 +92025,32 @@
    "submitted": "46357.5912962963"
   },
   {
-   "id": "6745",
-   "date": "2026-12-03",
-   "dept": "Marketing",
-   "requester": "โบ",
-   "phone": "0624292244",
+   "id": "6727",
+   "date": "2026-12-02",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
    "task": "ส่งเอกสาร",
-   "loc": "Capricci เย็นอากาศ 1",
-   "contact": "-",
+   "loc": "Alpea",
+   "contact": "คุณ ณัชชา",
+   "contact_phone": "02-180 8974",
+   "notes": "สรุปใบสั่งซื้อเพื่อการเซ็นอนุมัติ",
+   "shift": "บ่าย",
+   "submitted": "46357.3751157407"
+  },
+  {
+   "id": "6738",
+   "date": "2026-12-02",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Marlo &1749 ถ.จันทร์เก่า",
+   "contact": "Marlo",
    "contact_phone": "-",
-   "notes": "Wine Menu",
+   "notes": "รับตารางงานของพีีบี คนขับรถ",
    "shift": "เช้า",
-   "submitted": "46357.618912037"
+   "submitted": "46357.502349537"
   },
   {
    "id": "6746",
@@ -92417,6 +92403,20 @@
    "submitted": "46358.612025463"
   },
   {
+   "id": "6745",
+   "date": "2026-12-03",
+   "dept": "Marketing",
+   "requester": "โบ",
+   "phone": "0624292244",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "-",
+   "contact_phone": "-",
+   "notes": "Wine Menu",
+   "shift": "บ่าย",
+   "submitted": "46357.618912037"
+  },
+  {
    "id": "6771",
    "date": "2026-12-03",
    "dept": "Finance",
@@ -92599,34 +92599,6 @@
    "submitted": "46359.3999421296"
   },
   {
-   "id": "6784",
-   "date": "2026-12-03",
-   "dept": "Operation",
-   "requester": "Koy",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "K.rattikan Bcaf",
-   "contact_phone": "-",
-   "notes": "non po FAQ",
-   "shift": "เช้า",
-   "submitted": "46359.4006134259"
-  },
-  {
-   "id": "6785",
-   "date": "2026-12-03",
-   "dept": "Operation",
-   "requester": "KOY",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "P koko",
-   "contact_phone": "-",
-   "notes": "non po T23",
-   "shift": "เช้า",
-   "submitted": "46359.4009375"
-  },
-  {
    "id": "6786",
    "date": "2026-12-03",
    "dept": "Procurement",
@@ -92709,6 +92681,20 @@
    "notes": "cash advance alpea",
    "shift": "เช้า",
    "submitted": "46359.4242939815"
+  },
+  {
+   "id": "6792",
+   "date": "2026-12-03",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "021808975",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K'หมี",
+   "contact_phone": "020801000 - 2260",
+   "notes": "",
+   "shift": "เช้า",
+   "submitted": "46359.4456134259"
   }
  ]
 }
