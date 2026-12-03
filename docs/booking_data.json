@@ -1,6 +1,6 @@
 {
- "generated_at": "03/12/2026 10:46 น.",
- "count": 6621,
+ "generated_at": "03/12/2026 10:54 น.",
+ "count": 6624,
  "records": [
   {
    "id": "1",
@@ -92695,6 +92695,48 @@
    "notes": "",
    "shift": "เช้า",
    "submitted": "46359.4456134259"
+  },
+  {
+   "id": "6793",
+   "date": "2026-12-03",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.หมี",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46359.4458912037"
+  },
+  {
+   "id": "6794",
+   "date": "2026-12-03",
+   "dept": "Marketing",
+   "requester": "DA",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "เช้า",
+   "submitted": "46359.4480324074"
+  },
+  {
+   "id": "6795",
+   "date": "2026-12-03",
+   "dept": "Business Strategy",
+   "requester": "PJ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "เช้า",
+   "submitted": "46359.4483449074"
   }
  ]
 }
