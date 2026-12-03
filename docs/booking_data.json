@@ -1,6 +1,6 @@
 {
- "generated_at": "03/12/2026 10:54 น.",
- "count": 6624,
+ "generated_at": "03/12/2026 14:18 น.",
+ "count": 6626,
  "records": [
   {
    "id": "1",
@@ -92737,6 +92737,34 @@
    "notes": "non po",
    "shift": "เช้า",
    "submitted": "46359.4483449074"
+  },
+  {
+   "id": "6796",
+   "date": "2026-12-04",
+   "dept": "Human Resources",
+   "requester": "Gob",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "chef mai",
+   "contact_phone": "-",
+   "notes": "เอกสารส่งกลับ",
+   "shift": "บ่าย",
+   "submitted": "46359.449849537"
+  },
+  {
+   "id": "6797",
+   "date": "2026-12-03",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "บ่าย",
+   "submitted": "46359.5794675926"
   }
  ]
 }
