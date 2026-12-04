@@ -1,6 +1,6 @@
 {
- "generated_at": "04/12/2026 14:17 น.",
- "count": 6647,
+ "generated_at": "04/12/2026 14:20 น.",
+ "count": 6645,
  "records": [
   {
    "id": "1",
@@ -93031,34 +93031,6 @@
    "notes": "เอกสารลงนาม",
    "shift": "บ่าย",
    "submitted": "46360.5796180556"
-  },
-  {
-   "id": "6817",
-   "date": "2026-12-04",
-   "dept": "Human Resources",
-   "requester": "GOB",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "Lawoi",
-   "contact": "Chef mai",
-   "contact_phone": "-",
-   "notes": "เอกสารส่งกลับ",
-   "shift": "บ่าย",
-   "submitted": "46360.5800231481"
-  },
-  {
-   "id": "6818",
-   "date": "2026-12-04",
-   "dept": "Procurement",
-   "requester": "จัดซื้อ",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "P koko",
-   "contact_phone": "-",
-   "notes": "INV GR",
-   "shift": "บ่าย",
-   "submitted": "46360.5943055556"
   }
  ]
 }
