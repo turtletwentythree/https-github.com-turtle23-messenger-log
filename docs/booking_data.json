@@ -1,6 +1,6 @@
 {
- "generated_at": "04/12/2026 14:20 น.",
- "count": 6645,
+ "generated_at": "04/12/2026 23:01 น.",
+ "count": 6647,
  "records": [
   {
    "id": "1",
@@ -92739,20 +92739,6 @@
    "submitted": "46359.4483449074"
   },
   {
-   "id": "6796",
-   "date": "2026-12-04",
-   "dept": "Human Resources",
-   "requester": "Gob",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "chef mai",
-   "contact_phone": "-",
-   "notes": "เอกสารส่งกลับ",
-   "shift": "บ่าย",
-   "submitted": "46359.449849537"
-  },
-  {
    "id": "6797",
    "date": "2026-12-03",
    "dept": "Executive",
@@ -92765,6 +92751,20 @@
    "notes": "non po",
    "shift": "บ่าย",
    "submitted": "46359.5794675926"
+  },
+  {
+   "id": "6796",
+   "date": "2026-12-04",
+   "dept": "Human Resources",
+   "requester": "Gob",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "chef mai",
+   "contact_phone": "-",
+   "notes": "เอกสารส่งกลับ",
+   "shift": "บ่าย",
+   "submitted": "46359.449849537"
   },
   {
    "id": "6798",
@@ -93031,6 +93031,34 @@
    "notes": "เอกสารลงนาม",
    "shift": "บ่าย",
    "submitted": "46360.5796180556"
+  },
+  {
+   "id": "6820",
+   "date": "2026-12-04",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "K.nil",
+   "contact_phone": "-",
+   "notes": "ค่าเช่า",
+   "shift": "บ่าย",
+   "submitted": "46360.5950115741"
+  },
+  {
+   "id": "6821",
+   "date": "2026-12-08",
+   "dept": "Accounting",
+   "requester": "chef mai",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เอิธร์",
+   "contact_phone": "-",
+   "notes": "reim youtube ais true",
+   "shift": "เช้า",
+   "submitted": "46360.6025347222"
   }
  ]
 }
