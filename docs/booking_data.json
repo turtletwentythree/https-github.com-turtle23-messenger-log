@@ -1,6 +1,6 @@
 {
- "generated_at": "03/12/2026 17:44 น.",
- "count": 6626,
+ "generated_at": "04/12/2026 11:03 น.",
+ "count": 6632,
  "records": [
   {
    "id": "1",
@@ -92765,6 +92765,90 @@
    "notes": "non po",
    "shift": "บ่าย",
    "submitted": "46359.5794675926"
+  },
+  {
+   "id": "6798",
+   "date": "2026-12-04",
+   "dept": "Operation",
+   "requester": "Wassana",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณเพื่อนและคุณเจน legal BTSG ชั้น 30",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสารสำหรับจดทะเบียนสาขา และจด Vat",
+   "shift": "เช้า",
+   "submitted": "46359.7569560185"
+  },
+  {
+   "id": "6799",
+   "date": "2026-12-04",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ Few",
+   "contact_phone": "02-080 1000  #2263",
+   "notes": "Inv. ตัวจริง Alpea",
+   "shift": "เช้า",
+   "submitted": "46360.3461689815"
+  },
+  {
+   "id": "6800",
+   "date": "2026-12-04",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ เอิร์ธ",
+   "contact_phone": "02-080 1000 #2298",
+   "notes": "วางบิลตัวจริง Bacchus",
+   "shift": "เช้า",
+   "submitted": "46360.3468981481"
+  },
+  {
+   "id": "6801",
+   "date": "2026-12-04",
+   "dept": "Human Resources",
+   "requester": "Pattiya H",
+   "phone": "020801000",
+   "task": "ส่งเอกสาร",
+   "loc": "อาคารตรีทิพย์ ชั้น 1",
+   "contact": "ฝ่ายหลักทรัพย์บริการ ทะเบียน ปฏิบัติการกองทุน",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46360.3728240741"
+  },
+  {
+   "id": "6802",
+   "date": "2026-12-04",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.หมี",
+   "contact_phone": "-",
+   "notes": "RCS",
+   "shift": "เช้า",
+   "submitted": "46360.4031365741"
+  },
+  {
+   "id": "6803",
+   "date": "2026-12-04",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "021808975",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "เช้า",
+   "submitted": "46360.4216550926"
   }
  ]
 }
