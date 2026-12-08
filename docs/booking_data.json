@@ -1,6 +1,6 @@
 {
- "generated_at": "08/12/2026 10:27 น.",
- "count": 6651,
+ "generated_at": "08/12/2026 10:31 น.",
+ "count": 6652,
  "records": [
   {
    "id": "1",
@@ -93115,6 +93115,20 @@
    "notes": "เอกสาร",
    "shift": "เช้า",
    "submitted": "46364.4327662037"
+  },
+  {
+   "id": "6826",
+   "date": "2026-12-08",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46364.4352083333"
   }
  ]
 }
