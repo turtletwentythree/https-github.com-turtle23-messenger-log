@@ -1,6 +1,6 @@
 {
- "generated_at": "08/12/2026 14:04 น.",
- "count": 6662,
+ "generated_at": "08/12/2026 14:20 น.",
+ "count": 6665,
  "records": [
   {
    "id": "1",
@@ -93269,6 +93269,48 @@
    "notes": "",
    "shift": "บ่าย",
    "submitted": "46364.5781828704"
+  },
+  {
+   "id": "6837",
+   "date": "2026-12-08",
+   "dept": "Human Resources",
+   "requester": "Pare",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Kronos (Sushi Saryu)",
+   "contact": "K.mook",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46364.5757175926"
+  },
+  {
+   "id": "6838",
+   "date": "2026-12-08",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46364.5944444444"
+  },
+  {
+   "id": "6839",
+   "date": "2026-12-08",
+   "dept": "Human Resources",
+   "requester": "Pare",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Kappo Takashi S38",
+   "contact": "K.Tan",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46364.5949074074"
   }
  ]
 }
