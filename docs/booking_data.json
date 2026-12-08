@@ -1,6 +1,6 @@
 {
- "generated_at": "08/12/2026 05:53 น.",
- "count": 6647,
+ "generated_at": "08/12/2026 10:23 น.",
+ "count": 6650,
  "records": [
   {
    "id": "1",
@@ -93059,6 +93059,48 @@
    "notes": "reim youtube ais true",
    "shift": "เช้า",
    "submitted": "46360.6025347222"
+  },
+  {
+   "id": "6822",
+   "date": "2026-12-08",
+   "dept": "Marketing",
+   "requester": "bo",
+   "phone": "0624292244",
+   "task": "รับของและส่งต่อ",
+   "loc": "Others",
+   "contact": "ส่งร้าน Capricci",
+   "contact_phone": "ร้าน capricci",
+   "notes": "-",
+   "shift": "บ่าย",
+   "submitted": "46364.373599537"
+  },
+  {
+   "id": "6823",
+   "date": "2026-12-08",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ เอิร์ธ",
+   "contact_phone": "02-080 1000 #2298",
+   "notes": "ใบเสร็จรับเงิน Rentokil / Inv. ตัวจริง แสงนำส่อง",
+   "shift": "เช้า",
+   "submitted": "46364.388587963"
+  },
+  {
+   "id": "6824",
+   "date": "2026-12-08",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 #2260",
+   "notes": "Inv. ตัวจริง งอกงาม",
+   "shift": "เช้า",
+   "submitted": "46364.3897685185"
   }
  ]
 }
