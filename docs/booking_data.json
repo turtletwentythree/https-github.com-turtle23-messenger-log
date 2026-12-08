@@ -1,6 +1,6 @@
 {
- "generated_at": "08/12/2026 14:20 น.",
- "count": 6665,
+ "generated_at": "08/12/2026 14:25 น.",
+ "count": 6668,
  "records": [
   {
    "id": "1",
@@ -93311,6 +93311,48 @@
    "notes": "เอกสาร",
    "shift": "บ่าย",
    "submitted": "46364.5949074074"
+  },
+  {
+   "id": "6840",
+   "date": "2026-12-08",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "ใบวางบิล",
+   "shift": "บ่าย",
+   "submitted": "46364.5954398148"
+  },
+  {
+   "id": "6841",
+   "date": "2026-12-08",
+   "dept": "Operation",
+   "requester": "K.nan T23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Kappo Takashi S38",
+   "contact": "K.tan",
+   "contact_phone": "-",
+   "notes": "เอกสาร con",
+   "shift": "บ่าย",
+   "submitted": "46364.5961458333"
+  },
+  {
+   "id": "6842",
+   "date": "2026-12-08",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46364.5965856481"
   }
  ]
 }
