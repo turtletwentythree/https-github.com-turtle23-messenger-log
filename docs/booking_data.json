@@ -1,6 +1,6 @@
 {
- "generated_at": "08/12/2026 14:58 น.",
- "count": 6668,
+ "generated_at": "09/12/2026 03:08 น.",
+ "count": 6669,
  "records": [
   {
    "id": "1",
@@ -93353,6 +93353,20 @@
    "notes": "เอกสารลงนามส่งคืน",
    "shift": "บ่าย",
    "submitted": "46364.5965856481"
+  },
+  {
+   "id": "6843",
+   "date": "2026-12-09",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BK Salon สาธุประดิษฐ์",
+   "contact": "K.Maysa-ผู้ช่วย Chef Ton",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสารให้ Chef Ton ลงนามค่ะ",
+   "shift": "บ่าย",
+   "submitted": "46364.6446527778"
   }
  ]
 }
