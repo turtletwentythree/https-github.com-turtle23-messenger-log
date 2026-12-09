@@ -1,6 +1,6 @@
 {
- "generated_at": "09/12/2026 10:20 น.",
- "count": 6675,
+ "generated_at": "09/12/2026 10:21 น.",
+ "count": 6677,
  "records": [
   {
    "id": "1",
@@ -93451,6 +93451,34 @@
    "notes": "เอกสารลงนามส่งคืน",
    "shift": "เช้า",
    "submitted": "46365.4033333333"
+  },
+  {
+   "id": "6850",
+   "date": "2026-12-09",
+   "dept": "Procurement",
+   "requester": "๋JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 #2260",
+   "notes": "เอกสารตัวจริง โพล่าแบร์ ที่มีการแก้ไขชื่อที่อยู่",
+   "shift": "เช้า",
+   "submitted": "46365.4096064815"
+  },
+  {
+   "id": "6851",
+   "date": "2026-12-09",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po Pboss P grace",
+   "shift": "เช้า",
+   "submitted": "46365.4158217593"
   }
  ]
 }
