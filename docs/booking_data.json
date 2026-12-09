@@ -1,6 +1,6 @@
 {
- "generated_at": "09/12/2026 03:08 น.",
- "count": 6669,
+ "generated_at": "09/12/2026 10:10 น.",
+ "count": 6675,
  "records": [
   {
    "id": "1",
@@ -93367,6 +93367,90 @@
    "notes": "ส่งเอกสารให้ Chef Ton ลงนามค่ะ",
    "shift": "บ่าย",
    "submitted": "46364.6446527778"
+  },
+  {
+   "id": "6844",
+   "date": "2026-12-09",
+   "dept": "Accounting",
+   "requester": "ฟิวส์",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Lawoi",
+   "contact": "เชฟป๊อบ",
+   "contact_phone": "-",
+   "notes": "ใบเสร็จค่าเช่า 12/2026",
+   "shift": "บ่าย",
+   "submitted": "46365.4000347222"
+  },
+  {
+   "id": "6845",
+   "date": "2026-12-09",
+   "dept": "Accounting",
+   "requester": "ฟิวส์",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "K.natcha",
+   "contact_phone": "-",
+   "notes": "เอกสารเชฟลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46365.4009606481"
+  },
+  {
+   "id": "6846",
+   "date": "2026-12-09",
+   "dept": "Accounting",
+   "requester": "sushi saryu",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.pare HR",
+   "contact_phone": "-",
+   "notes": "เอกสารพนักงาน",
+   "shift": "เช้า",
+   "submitted": "46365.4013888889"
+  },
+  {
+   "id": "6847",
+   "date": "2026-12-09",
+   "dept": "Accounting",
+   "requester": "นิล",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "Inv petty cash",
+   "shift": "เช้า",
+   "submitted": "46365.4019560185"
+  },
+  {
+   "id": "6848",
+   "date": "2026-12-09",
+   "dept": "Accounting",
+   "requester": "Lucky T5",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.pare  HR",
+   "contact_phone": "-",
+   "notes": "เอกสารประกันสังคม",
+   "shift": "เช้า",
+   "submitted": "46365.4025578704"
+  },
+  {
+   "id": "6849",
+   "date": "2026-12-09",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "เช้า",
+   "submitted": "46365.4033333333"
   }
  ]
 }
