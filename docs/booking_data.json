@@ -1,6 +1,6 @@
 {
- "generated_at": "09/12/2026 10:21 น.",
- "count": 6677,
+ "generated_at": "09/12/2026 10:46 น.",
+ "count": 6681,
  "records": [
   {
    "id": "1",
@@ -93479,6 +93479,62 @@
    "notes": "non po Pboss P grace",
    "shift": "เช้า",
    "submitted": "46365.4158217593"
+  },
+  {
+   "id": "6852",
+   "date": "2026-12-09",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46365.4235300926"
+  },
+  {
+   "id": "6853",
+   "date": "2026-12-09",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P อ้อม",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46365.4453125"
+  },
+  {
+   "id": "6854",
+   "date": "2026-12-09",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P ปุ้ย",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46365.4455439815"
+  },
+  {
+   "id": "6855",
+   "date": "2026-12-09",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BKK",
+   "contact": "tsuya",
+   "contact_phone": "026264505",
+   "notes": "เอกสารส่งเช็คกรุงเทพ",
+   "shift": "บ่าย",
+   "submitted": "46365.4458217593"
   }
  ]
 }
