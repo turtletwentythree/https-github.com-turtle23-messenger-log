@@ -1,6 +1,6 @@
 {
- "generated_at": "09/12/2026 14:30 น.",
- "count": 6696,
+ "generated_at": "10/12/2026 01:29 น.",
+ "count": 6697,
  "records": [
   {
    "id": "1",
@@ -93375,7 +93375,7 @@
    "requester": "ฟิวส์",
    "phone": "-",
    "task": "ส่งเอกสาร",
-   "loc": "Lawoi",
+   "loc": "Alpea",
    "contact": "เชฟป๊อบ",
    "contact_phone": "-",
    "notes": "ใบเสร็จค่าเช่า 12/2026",
@@ -93529,7 +93529,7 @@
    "requester": "K.nan t23",
    "phone": "-",
    "task": "ส่งเอกสาร",
-   "loc": "BKK",
+   "loc": "BBL",
    "contact": "tsuya",
    "contact_phone": "026264505",
    "notes": "เอกสารส่งเช็คกรุงเทพ",
@@ -93658,7 +93658,7 @@
    "loc": "BTSV Fl.G",
    "contact": "K.natcha",
    "contact_phone": "-",
-   "notes": "เอกสารลงนามเชฟ",
+   "notes": "เอกสารลงนามเชฟ 1 ถุง",
    "shift": "บ่าย",
    "submitted": "46365.5575810185"
   },
@@ -93728,7 +93728,7 @@
    "loc": "BTSV Fl.G",
    "contact": "P mint",
    "contact_phone": "-",
-   "notes": "เอกสารลงนาม 1 ถุง",
+   "notes": "เอกสารลงนาม 1 ถุง (ขาด 1 ชุด)",
    "shift": "บ่าย",
    "submitted": "46365.5946180556"
   },
@@ -93745,6 +93745,20 @@
    "notes": "petty cash cash advance",
    "shift": "บ่าย",
    "submitted": "46365.6021759259"
+  },
+  {
+   "id": "6871",
+   "date": "2026-12-09",
+   "dept": "Operation",
+   "requester": "Koy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Pอ้อม",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "บ่าย",
+   "submitted": "46365.602650463"
   }
  ]
 }
