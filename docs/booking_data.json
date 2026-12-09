@@ -1,6 +1,6 @@
 {
- "generated_at": "09/12/2026 10:46 น.",
- "count": 6681,
+ "generated_at": "09/12/2026 11:44 น.",
+ "count": 6683,
  "records": [
   {
    "id": "1",
@@ -93535,6 +93535,34 @@
    "notes": "เอกสารส่งเช็คกรุงเทพ",
    "shift": "บ่าย",
    "submitted": "46365.4458217593"
+  },
+  {
+   "id": "6856",
+   "date": "2026-12-09",
+   "dept": "Procurement",
+   "requester": "Jc",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "หมี",
+   "contact_phone": "-",
+   "notes": "ใบกับภาษีตัวจริง blue square",
+   "shift": "เช้า",
+   "submitted": "46365.4463425926"
+  },
+  {
+   "id": "6857",
+   "date": "2026-12-09",
+   "dept": "Legal",
+   "requester": "เกรซ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BK Salon สาธุประดิษฐ์",
+   "contact": "K.maysa",
+   "contact_phone": "-",
+   "notes": "เอกสารเชฟลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46365.4545833333"
   }
  ]
 }
