@@ -1,6 +1,6 @@
 {
- "generated_at": "09/12/2026 14:16 น.",
- "count": 6694,
+ "generated_at": "09/12/2026 14:30 น.",
+ "count": 6696,
  "records": [
   {
    "id": "1",
@@ -93717,6 +93717,34 @@
    "notes": "Pve ค่าเช่า ค่าอุปกรณื",
    "shift": "บ่าย",
    "submitted": "46365.5915625"
+  },
+  {
+   "id": "6869",
+   "date": "2026-12-09",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม 1 ถุง",
+   "shift": "บ่าย",
+   "submitted": "46365.5946180556"
+  },
+  {
+   "id": "6870",
+   "date": "2026-12-09",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P.ying Bcaf",
+   "contact_phone": "-",
+   "notes": "petty cash cash advance",
+   "shift": "บ่าย",
+   "submitted": "46365.6021759259"
   }
  ]
 }
