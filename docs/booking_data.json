@@ -1,6 +1,6 @@
 {
- "generated_at": "09/12/2026 14:03 น.",
- "count": 6692,
+ "generated_at": "09/12/2026 14:16 น.",
+ "count": 6694,
  "records": [
   {
    "id": "1",
@@ -93689,6 +93689,34 @@
    "notes": "ฝากซองเปล่าไปบ้านเต่า",
    "shift": "บ่าย",
    "submitted": "46365.5724074074"
+  },
+  {
+   "id": "6867",
+   "date": "2026-12-09",
+   "dept": "Operation",
+   "requester": "Koy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.jirath Legal",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46365.572962963"
+  },
+  {
+   "id": "6868",
+   "date": "2026-12-09",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ไก่ Bcaf",
+   "contact_phone": "-",
+   "notes": "Pve ค่าเช่า ค่าอุปกรณื",
+   "shift": "บ่าย",
+   "submitted": "46365.5915625"
   }
  ]
 }
