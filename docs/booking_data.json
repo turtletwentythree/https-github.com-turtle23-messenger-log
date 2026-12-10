@@ -1,6 +1,6 @@
 {
- "generated_at": "10/12/2026 09:47 น.",
- "count": 6699,
+ "generated_at": "10/12/2026 11:01 น.",
+ "count": 6703,
  "records": [
   {
    "id": "1",
@@ -93787,6 +93787,62 @@
    "notes": "รับกล่องกระดาษใส่ bakery มาจาก marlo",
    "shift": "บ่าย",
    "submitted": "46365.6692476852"
+  },
+  {
+   "id": "6874",
+   "date": "2026-12-10",
+   "dept": "Accounting",
+   "requester": "นิล",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "แก้ไข petty cash",
+   "shift": "เช้า",
+   "submitted": "46366.3842476852"
+  },
+  {
+   "id": "6875",
+   "date": "2026-12-10",
+   "dept": "Marketing",
+   "requester": "Mind",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P pare HR",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "เช้า",
+   "submitted": "46366.408125"
+  },
+  {
+   "id": "6876",
+   "date": "2026-12-10",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "021808975",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P'โก้",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "เช้า",
+   "submitted": "46366.4473263889"
+  },
+  {
+   "id": "6877",
+   "date": "2026-12-10",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ฟิวส์",
+   "contact_phone": "-",
+   "notes": "CHQ ส่งคืน",
+   "shift": "เช้า",
+   "submitted": "46366.4084143519"
   }
  ]
 }
