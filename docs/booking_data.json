@@ -1,6 +1,6 @@
 {
- "generated_at": "10/12/2026 14:24 น.",
- "count": 6713,
+ "generated_at": "10/12/2026 14:39 น.",
+ "count": 6717,
  "records": [
   {
    "id": "1",
@@ -93983,6 +93983,62 @@
    "notes": "",
    "shift": "บ่าย",
    "submitted": "46366.5872222222"
+  },
+  {
+   "id": "6888",
+   "date": "2026-12-10",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Achi",
+   "contact_phone": "-",
+   "notes": "เอกสาร TS",
+   "shift": "บ่าย",
+   "submitted": "46366.5273726852"
+  },
+  {
+   "id": "6889",
+   "date": "2026-12-10",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46366.6080555556"
+  },
+  {
+   "id": "6890",
+   "date": "2026-12-10",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Achi",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม JJ TC ส่งคืน 1 ถุง",
+   "shift": "บ่าย",
+   "submitted": "46366.608912037"
+  },
+  {
+   "id": "6891",
+   "date": "2026-12-10",
+   "dept": "IT",
+   "requester": "Boss",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.จุ๋ม",
+   "contact_phone": "-",
+   "notes": "เอกสารเมโม่",
+   "shift": "บ่าย",
+   "submitted": "46366.6094791667"
   }
  ]
 }
