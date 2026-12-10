@@ -1,6 +1,6 @@
 {
- "generated_at": "10/12/2026 14:39 น.",
- "count": 6717,
+ "generated_at": "10/12/2026 14:49 น.",
+ "count": 6718,
  "records": [
   {
    "id": "1",
@@ -94039,6 +94039,20 @@
    "notes": "เอกสารเมโม่",
    "shift": "บ่าย",
    "submitted": "46366.6094791667"
+  },
+  {
+   "id": "6892",
+   "date": "2026-12-17",
+   "dept": "Project Development",
+   "requester": "PJ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "Reim NOV",
+   "shift": "บ่าย",
+   "submitted": "46366.6104282407"
   }
  ]
 }
