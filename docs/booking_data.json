@@ -1,6 +1,6 @@
 {
- "generated_at": "10/12/2026 01:29 น.",
- "count": 6697,
+ "generated_at": "10/12/2026 09:47 น.",
+ "count": 6699,
  "records": [
   {
    "id": "1",
@@ -93759,6 +93759,34 @@
    "notes": "non po",
    "shift": "บ่าย",
    "submitted": "46365.602650463"
+  },
+  {
+   "id": "6872",
+   "date": "2026-12-11",
+   "dept": "Marketing",
+   "requester": "พลอย",
+   "phone": "0818345155",
+   "task": "รับของมาที่ออฟฟิศ",
+   "loc": "Marlo &1749 ถ.จันทร์เก่า",
+   "contact": "น้องๆ bartender",
+   "contact_phone": "0984446625",
+   "notes": "รับกล่อง bakery 1 กล่อง มาที่ The Unicorn",
+   "shift": "เช้า",
+   "submitted": "46365.6297453704"
+  },
+  {
+   "id": "6873",
+   "date": "2026-12-10",
+   "dept": "Marketing",
+   "requester": "พลอย",
+   "phone": "0818345155",
+   "task": "รับของมาที่ออฟฟิศ",
+   "loc": "Marlo &1749 ถ.จันทร์เก่า",
+   "contact": "น้องๆ บาริสต้า",
+   "contact_phone": "0984446625",
+   "notes": "รับกล่องกระดาษใส่ bakery มาจาก marlo",
+   "shift": "บ่าย",
+   "submitted": "46365.6692476852"
   }
  ]
 }
