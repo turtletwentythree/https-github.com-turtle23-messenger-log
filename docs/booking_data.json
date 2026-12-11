@@ -1,6 +1,6 @@
 {
- "generated_at": "11/12/2026 07:45 น.",
- "count": 6723,
+ "generated_at": "11/12/2026 10:19 น.",
+ "count": 6726,
  "records": [
   {
    "id": "1",
@@ -94123,6 +94123,48 @@
    "notes": "ใบสั่งซื้อ RCS เพื่อเชฟลงนาม",
    "shift": "บ่าย",
    "submitted": "46366.7768055556"
+  },
+  {
+   "id": "6898",
+   "date": "2026-12-11",
+   "dept": "Procurement",
+   "requester": "พี่ธง",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณหมี  BCAF",
+   "contact_phone": "-",
+   "notes": "ชุดทำเบิกร้อยชักสาม",
+   "shift": "เช้า",
+   "submitted": "46367.3720486111"
+  },
+  {
+   "id": "6899",
+   "date": "2026-12-11",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46367.3738310185"
+  },
+  {
+   "id": "6900",
+   "date": "2026-12-11",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "0956607584",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Koko BCAF",
+   "contact_phone": "-",
+   "notes": "Petty cash mmpz 0812-001",
+   "shift": "เช้า",
+   "submitted": "46367.4084837963"
   }
  ]
 }
