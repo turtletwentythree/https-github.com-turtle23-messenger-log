@@ -1,6 +1,6 @@
 {
- "generated_at": "10/12/2026 14:53 น.",
- "count": 6718,
+ "generated_at": "11/12/2026 07:45 น.",
+ "count": 6723,
  "records": [
   {
    "id": "1",
@@ -94053,6 +94053,76 @@
    "notes": "Reim NOV",
    "shift": "บ่าย",
    "submitted": "46366.6104282407"
+  },
+  {
+   "id": "6893",
+   "date": "2026-12-10",
+   "dept": "Procurement",
+   "requester": "๋JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "GOWIN Dimsum",
+   "contact": "คุณ เมย์",
+   "contact_phone": "02-180 8974",
+   "notes": "ใบสั่งซื้อเพื่อการลงนามเชฟต้น",
+   "shift": "บ่าย",
+   "submitted": "46366.7740277778"
+  },
+  {
+   "id": "6894",
+   "date": "2026-12-10",
+   "dept": "Procurement",
+   "requester": "๋JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 #2260",
+   "notes": "เอกสารการรับสินค้าบริษัท โชติชา - RCS",
+   "shift": "เช้า",
+   "submitted": "46366.7747916667"
+  },
+  {
+   "id": "6895",
+   "date": "2026-12-11",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 #2260",
+   "notes": "เอกสารการรับสินค้าบริษัท โชติชา - RCS",
+   "shift": "เช้า",
+   "submitted": "46366.7755902778"
+  },
+  {
+   "id": "6896",
+   "date": "2026-12-11",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ Few",
+   "contact_phone": "02-080 1000 #2263",
+   "notes": "สรุปใบสั่งซื้อ",
+   "shift": "เช้า",
+   "submitted": "46366.7762615741"
+  },
+  {
+   "id": "6897",
+   "date": "2026-12-11",
+   "dept": "Procurement",
+   "requester": "๋JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "GOWIN Dimsum",
+   "contact": "คุณ เมษา",
+   "contact_phone": "02-180 8974",
+   "notes": "ใบสั่งซื้อ RCS เพื่อเชฟลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46366.7768055556"
   }
  ]
 }
