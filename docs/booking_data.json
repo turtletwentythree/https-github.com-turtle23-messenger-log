@@ -1,6 +1,6 @@
 {
- "generated_at": "11/12/2026 11:30 น.",
- "count": 6732,
+ "generated_at": "11/12/2026 14:26 น.",
+ "count": 6735,
  "records": [
   {
    "id": "1",
@@ -94249,6 +94249,48 @@
    "notes": "เอกสารเบิก",
    "shift": "บ่าย",
    "submitted": "46367.4764351852"
+  },
+  {
+   "id": "6908",
+   "date": "2026-12-11",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "T23 cash advance",
+   "shift": "บ่าย",
+   "submitted": "46367.4793287037"
+  },
+  {
+   "id": "6909",
+   "date": "2026-12-11",
+   "dept": "Marketing",
+   "requester": "Mod",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "บ่าย",
+   "submitted": "46367.5074074074"
+  },
+  {
+   "id": "6910",
+   "date": "2026-12-11",
+   "dept": "Executive",
+   "requester": "K.เว้ง",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.พริม เลขาคุณเควิน",
+   "contact_phone": "0925934452",
+   "notes": "เมล็ดกาแฟ​ ให้คุณพริม​ เลขา​คุณเควิน​ ที่​ BTSV​",
+   "shift": "บ่าย",
+   "submitted": "46367.56125"
   }
  ]
 }
