@@ -1,6 +1,6 @@
 {
- "generated_at": "11/12/2026 15:11 น.",
- "count": 6735,
+ "generated_at": "11/12/2026 15:16 น.",
+ "count": 6737,
  "records": [
   {
    "id": "1",
@@ -94291,6 +94291,34 @@
    "notes": "เมล็ดกาแฟ​ ให้คุณพริม​ เลขา​คุณเควิน​ ที่​ BTSV​",
    "shift": "บ่าย",
    "submitted": "46367.56125"
+  },
+  {
+   "id": "6911",
+   "date": "2026-12-11",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46367.5897800926"
+  },
+  {
+   "id": "6912",
+   "date": "2026-12-11",
+   "dept": "Marketing",
+   "requester": "Pap",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Kappo Takashi S38",
+   "contact": "K.tan",
+   "contact_phone": "-",
+   "notes": "เมนู",
+   "shift": "บ่าย",
+   "submitted": "46367.6324189815"
   }
  ]
 }
