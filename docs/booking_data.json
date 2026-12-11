@@ -1,6 +1,6 @@
 {
- "generated_at": "11/12/2026 10:19 น.",
- "count": 6726,
+ "generated_at": "11/12/2026 10:46 น.",
+ "count": 6728,
  "records": [
   {
    "id": "1",
@@ -94165,6 +94165,34 @@
    "notes": "Petty cash mmpz 0812-001",
    "shift": "เช้า",
    "submitted": "46367.4084837963"
+  },
+  {
+   "id": "6901",
+   "date": "2026-12-11",
+   "dept": "Marketing",
+   "requester": "Bo",
+   "phone": "0624292244",
+   "task": "รับเอกสาร",
+   "loc": "Logo DD",
+   "contact": "-",
+   "contact_phone": "ผู้ดูงาน 0971217947 พลอยค่ะ\nผู้งดูแลเรื่องส่งงาน 0908851606 คุณเล็ก",
+   "notes": "รับป้ายเรซิ่น",
+   "shift": "เช้า",
+   "submitted": "46367.441875"
+  },
+  {
+   "id": "6902",
+   "date": "2026-12-11",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "เช้า",
+   "submitted": "46367.445625"
   }
  ]
 }
