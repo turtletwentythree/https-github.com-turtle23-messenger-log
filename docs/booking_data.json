@@ -1,6 +1,6 @@
 {
- "generated_at": "14/12/2026 08:57 น.",
- "count": 6738,
+ "generated_at": "14/12/2026 10:01 น.",
+ "count": 6743,
  "records": [
   {
    "id": "1",
@@ -94333,6 +94333,76 @@
    "notes": "ประทับตรา KTT",
    "shift": "บ่าย",
    "submitted": "46367.6348958333"
+  },
+  {
+   "id": "6914",
+   "date": "2026-12-14",
+   "dept": "IT",
+   "requester": "บอส",
+   "phone": "0870021857",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "อชิ BCAF",
+   "contact_phone": "-",
+   "notes": "INVOICE KINN1 EDC",
+   "shift": "เช้า",
+   "submitted": "46370.3912152778"
+  },
+  {
+   "id": "6915",
+   "date": "2026-12-14",
+   "dept": "Project Development",
+   "requester": "PJ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.goB",
+   "contact_phone": "-",
+   "notes": "Barista เอกสาร",
+   "shift": "เช้า",
+   "submitted": "46370.4040509259"
+  },
+  {
+   "id": "6916",
+   "date": "2026-12-14",
+   "dept": "Project Development",
+   "requester": "PJ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "reim nov",
+   "shift": "เช้า",
+   "submitted": "46370.4049652778"
+  },
+  {
+   "id": "6917",
+   "date": "2026-12-14",
+   "dept": "Accounting",
+   "requester": "natcha",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ฟิวส์",
+   "contact_phone": "-",
+   "notes": "Qutation",
+   "shift": "เช้า",
+   "submitted": "46370.4159837963"
+  },
+  {
+   "id": "6918",
+   "date": "2026-12-14",
+   "dept": "Operation",
+   "requester": "Koy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.rattikan Bcaf",
+   "contact_phone": "-",
+   "notes": "non po First United",
+   "shift": "เช้า",
+   "submitted": "46370.4168055556"
   }
  ]
 }
