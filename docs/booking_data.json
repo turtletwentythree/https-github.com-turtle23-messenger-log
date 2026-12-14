@@ -1,6 +1,6 @@
 {
- "generated_at": "14/12/2026 14:12 น.",
- "count": 6755,
+ "generated_at": "14/12/2026 14:16 น.",
+ "count": 6756,
  "records": [
   {
    "id": "1",
@@ -94571,6 +94571,20 @@
    "notes": "ใบต่อนุญาตอาหาร",
    "shift": "บ่าย",
    "submitted": "46370.5822800926"
+  },
+  {
+   "id": "6931",
+   "date": "2026-12-14",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "casual kappo",
+   "shift": "บ่าย",
+   "submitted": "46370.5916203704"
   }
  ]
 }
