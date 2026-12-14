@@ -1,6 +1,6 @@
 {
- "generated_at": "14/12/2026 14:16 น.",
- "count": 6756,
+ "generated_at": "14/12/2026 14:39 น.",
+ "count": 6757,
  "records": [
   {
    "id": "1",
@@ -94419,20 +94419,6 @@
    "submitted": "46370.4174189815"
   },
   {
-   "id": "6920",
-   "date": "2026-12-14",
-   "dept": "Operation",
-   "requester": "K.nan t23",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "Alpea",
-   "contact": "K.natcha",
-   "contact_phone": "-",
-   "notes": "เอกสารลงนามเชฟ",
-   "shift": "บ่าย",
-   "submitted": "46370.4261805556"
-  },
-  {
    "id": "6921",
    "date": "2026-12-14",
    "dept": "Procurement",
@@ -94573,18 +94559,46 @@
    "submitted": "46370.5822800926"
   },
   {
-   "id": "6931",
+   "id": "6932",
    "date": "2026-12-14",
-   "dept": "Operation",
-   "requester": "Lyn",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
    "phone": "-",
    "task": "ส่งเอกสาร",
    "loc": "BTSV Fl.G",
    "contact": "P koko",
    "contact_phone": "-",
-   "notes": "casual kappo",
+   "notes": "INV GR",
    "shift": "บ่าย",
-   "submitted": "46370.5916203704"
+   "submitted": "46370.5940046296"
+  },
+  {
+   "id": "6933",
+   "date": "2026-12-14",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P นุ้น I2P",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46370.6063541667"
+  },
+  {
+   "id": "6934",
+   "date": "2026-12-14",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ประทับตราบริษัท",
+   "loc": "BTSV Fl.G",
+   "contact": "Legal",
+   "contact_phone": "-",
+   "notes": "ประทับตรา KTT",
+   "shift": "บ่าย",
+   "submitted": "46370.6067592593"
   }
  ]
 }
