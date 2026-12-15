@@ -1,6 +1,6 @@
 {
- "generated_at": "15/12/2026 15:17 น.",
- "count": 6787,
+ "generated_at": "15/12/2026 20:11 น.",
+ "count": 6788,
  "records": [
   {
    "id": "1",
@@ -95019,6 +95019,20 @@
    "notes": "เอกสารลงนามส่งคืน",
    "shift": "บ่าย",
    "submitted": "46371.6358333333"
+  },
+  {
+   "id": "6965",
+   "date": "2026-12-15",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "HR gob",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46371.6366898148"
   }
  ]
 }
