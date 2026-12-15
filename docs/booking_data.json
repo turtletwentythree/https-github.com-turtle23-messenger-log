@@ -1,6 +1,6 @@
 {
- "generated_at": "15/12/2026 10:30 น.",
- "count": 6768,
+ "generated_at": "15/12/2026 14:45 น.",
+ "count": 6776,
  "records": [
   {
    "id": "1",
@@ -94753,6 +94753,118 @@
    "notes": "เอกสารลงนาม",
    "shift": "เช้า",
    "submitted": "46371.4229513889"
+  },
+  {
+   "id": "6946",
+   "date": "2026-12-15",
+   "dept": "Legal",
+   "requester": "เกรซ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "N เพื่อน",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "เช้า",
+   "submitted": "46371.4247106481"
+  },
+  {
+   "id": "6947",
+   "date": "2026-12-16",
+   "dept": "Accounting",
+   "requester": "ฟิวส์",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "K.natcha",
+   "contact_phone": "-",
+   "notes": "INV  immoble",
+   "shift": "บ่าย",
+   "submitted": "46371.4517361111"
+  },
+  {
+   "id": "6948",
+   "date": "2026-12-15",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Koko BCAF",
+   "contact_phone": "-",
+   "notes": "Petty Cash MMPZ 0812-002",
+   "shift": "บ่าย",
+   "submitted": "46370.4578703704"
+  },
+  {
+   "id": "6949",
+   "date": "2026-12-15",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Ying BCAF",
+   "contact_phone": "-",
+   "notes": "Petty Cash Casual Alpea",
+   "shift": "บ่าย",
+   "submitted": "46371.4551273148"
+  },
+  {
+   "id": "6950",
+   "date": "2026-12-15",
+   "dept": "Product Development",
+   "requester": "Fai",
+   "phone": "061 398 1775",
+   "task": "ส่งเอกสาร",
+   "loc": "Q house lumpini 29F",
+   "contact": "Khun เก่ง",
+   "contact_phone": "0638962962",
+   "notes": "ก่อน 6 โมง 'รบกวนถ่ายรูปตอน่ส่งของให้ด้วยนะคะ  'ส่งHamper ให้ลูกค้า แล้วรบกวนให้คุณเก่งเซ้นต์รับของในเอกสาร Delivery Note ขวาล่าง สองใบ 1 ใบให้ลูกค้าเก็บไว้ อีกใบนึงคืนฝ้ายที่ออฟฟิสค่ะ ขอบคุณค่ะ",
+   "shift": "บ่าย",
+   "submitted": "46371.498900463"
+  },
+  {
+   "id": "6951",
+   "date": "2026-12-15",
+   "dept": "Finance",
+   "requester": "ตร๊ธนา (กอล์ฟ)",
+   "phone": "084-155-5758",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "บีม BCAF",
+   "contact_phone": "084-155-5758",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46371.5103935185"
+  },
+  {
+   "id": "6952",
+   "date": "2026-12-15",
+   "dept": "Marketing",
+   "requester": "Pap",
+   "phone": "099-256-3655",
+   "task": "ส่งเอกสาร",
+   "loc": "Kappo Takashi S38",
+   "contact": "พี่ลักกี้",
+   "contact_phone": "085-553-5662",
+   "notes": "ส่งเมนู Kappo",
+   "shift": "บ่าย",
+   "submitted": "46371.5503240741"
+  },
+  {
+   "id": "6953",
+   "date": "2026-12-15",
+   "dept": "Project Development",
+   "requester": "Ky",
+   "phone": "0659657846",
+   "task": "ส่งเอกสาร",
+   "loc": "Others",
+   "contact": "P'Koko",
+   "contact_phone": "-",
+   "notes": "-",
+   "shift": "บ่าย",
+   "submitted": "46371.5941087963"
   }
  ]
 }
