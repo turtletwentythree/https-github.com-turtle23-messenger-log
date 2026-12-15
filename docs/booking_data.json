@@ -1,6 +1,6 @@
 {
- "generated_at": "15/12/2026 10:03 น.",
- "count": 6767,
+ "generated_at": "15/12/2026 10:12 น.",
+ "count": 6768,
  "records": [
   {
    "id": "1",
@@ -94739,6 +94739,20 @@
    "notes": "non po แก้ไข",
    "shift": "เช้า",
    "submitted": "46371.4171064815"
+  },
+  {
+   "id": "6945",
+   "date": "2026-12-15",
+   "dept": "IT",
+   "requester": "ฺBoss",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.จุ๋ม",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม",
+   "shift": "เช้า",
+   "submitted": "46371.4229513889"
   }
  ]
 }
