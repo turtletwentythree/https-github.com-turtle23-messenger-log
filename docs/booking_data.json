@@ -1,6 +1,6 @@
 {
- "generated_at": "15/12/2026 15:08 น.",
- "count": 6783,
+ "generated_at": "15/12/2026 15:17 น.",
+ "count": 6787,
  "records": [
   {
    "id": "1",
@@ -94963,6 +94963,62 @@
    "notes": "เอกสาร",
    "shift": "บ่าย",
    "submitted": "46371.6296180556"
+  },
+  {
+   "id": "6961",
+   "date": "2026-12-15",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying Bcaf",
+   "contact_phone": "-",
+   "notes": "reim RCS 2 ซอง",
+   "shift": "บ่าย",
+   "submitted": "46371.6305208333"
+  },
+  {
+   "id": "6962",
+   "date": "2026-12-15",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46371.6351273148"
+  },
+  {
+   "id": "6963",
+   "date": "2026-12-15",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P อ้อม",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46371.6354513889"
+  },
+  {
+   "id": "6964",
+   "date": "2026-12-15",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Achi",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46371.6358333333"
   }
  ]
 }
