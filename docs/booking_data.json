@@ -1,6 +1,6 @@
 {
- "generated_at": "15/12/2026 14:45 น.",
- "count": 6776,
+ "generated_at": "15/12/2026 15:03 น.",
+ "count": 6780,
  "records": [
   {
    "id": "1",
@@ -94865,6 +94865,62 @@
    "notes": "-",
    "shift": "บ่าย",
    "submitted": "46371.5941087963"
+  },
+  {
+   "id": "6954",
+   "date": "2026-12-15",
+   "dept": "Marketing",
+   "requester": "Mod",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.jirath Legal",
+   "contact_phone": "-",
+   "notes": "เอกสารเเนบประกอบ",
+   "shift": "บ่าย",
+   "submitted": "46371.4521527778"
+  },
+  {
+   "id": "6955",
+   "date": "2026-12-15",
+   "dept": "Operation",
+   "requester": "koy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po ค่ารถบ้านเต่า",
+   "shift": "บ่าย",
+   "submitted": "46371.6225"
+  },
+  {
+   "id": "6956",
+   "date": "2026-12-15",
+   "dept": "Operation",
+   "requester": "koy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.rattikan Bcaf",
+   "contact_phone": "-",
+   "notes": "non po faq",
+   "shift": "บ่าย",
+   "submitted": "46371.6236458333"
+  },
+  {
+   "id": "6957",
+   "date": "2026-12-15",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.นุ่น",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46371.6242824074"
   }
  ]
 }
