@@ -1,6 +1,6 @@
 {
- "generated_at": "15/12/2026 15:03 น.",
- "count": 6780,
+ "generated_at": "15/12/2026 15:08 น.",
+ "count": 6783,
  "records": [
   {
    "id": "1",
@@ -94859,7 +94859,7 @@
    "requester": "Ky",
    "phone": "0659657846",
    "task": "ส่งเอกสาร",
-   "loc": "Others",
+   "loc": "BTSV Fl.G",
    "contact": "P'Koko",
    "contact_phone": "-",
    "notes": "-",
@@ -94921,6 +94921,48 @@
    "notes": "INV GR",
    "shift": "บ่าย",
    "submitted": "46371.6242824074"
+  },
+  {
+   "id": "6958",
+   "date": "2026-12-15",
+   "dept": "Accounting",
+   "requester": "chef Et",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "HR Gob",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46371.6268634259"
+  },
+  {
+   "id": "6959",
+   "date": "2026-12-15",
+   "dept": "Accounting",
+   "requester": "K.maysa",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.หมี",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน 1 ถุง",
+   "shift": "บ่าย",
+   "submitted": "46371.6272569444"
+  },
+  {
+   "id": "6960",
+   "date": "2026-12-15",
+   "dept": "Legal",
+   "requester": "เกรซ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "N เพื่อน",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46371.6296180556"
   }
  ]
 }
