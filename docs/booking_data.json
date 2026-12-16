@@ -1,6 +1,6 @@
 {
- "generated_at": "16/12/2026 10:25 น.",
- "count": 6800,
+ "generated_at": "16/12/2026 13:33 น.",
+ "count": 6802,
  "records": [
   {
    "id": "1",
@@ -95201,6 +95201,34 @@
    "notes": "ประทับตรา alpea",
    "shift": "เช้า",
    "submitted": "46372.4309143518"
+  },
+  {
+   "id": "6978",
+   "date": "2026-12-16",
+   "dept": "Marketing",
+   "requester": "Pap",
+   "phone": "099-256-3655",
+   "task": "รับเอกสาร",
+   "loc": "เอนกปริ้นท์",
+   "contact": "เอก",
+   "contact_phone": "083-430-7707",
+   "notes": "รับสติ๊กเกอร์ 1,000 ชิ้น",
+   "shift": "บ่าย",
+   "submitted": "46372.4318287037"
+  },
+  {
+   "id": "6979",
+   "date": "2026-12-16",
+   "dept": "Project Development",
+   "requester": "Ky",
+   "phone": "0659657846",
+   "task": "รับของมาที่ออฟฟิศ",
+   "loc": "Others",
+   "contact": "Ky, Faii",
+   "contact_phone": "-",
+   "notes": "-",
+   "shift": "บ่าย",
+   "submitted": "46371.6097916667"
   }
  ]
 }
