@@ -1,6 +1,6 @@
 {
- "generated_at": "16/12/2026 14:18 น.",
- "count": 6809,
+ "generated_at": "16/12/2026 14:26 น.",
+ "count": 6812,
  "records": [
   {
    "id": "1",
@@ -95223,10 +95223,10 @@
    "requester": "Ky",
    "phone": "0659657846",
    "task": "รับของมาที่ออฟฟิศ",
-   "loc": "Others",
-   "contact": "Ky, Faii",
-   "contact_phone": "-",
-   "notes": "-",
+   "loc": "BTSV l North, 35F",
+   "contact": "Anny",
+   "contact_phone": "0909918039",
+   "notes": "รับซอส 2 หลอดจากคุณแอนนี่ มาให้กี้หรือฝ้ายที่ T23 Office ค่ะ",
    "shift": "บ่าย",
    "submitted": "46371.6097916667"
   },
@@ -95321,12 +95321,54 @@
    "requester": "โบ",
    "phone": "0624292244",
    "task": "รับของและส่งต่อ",
-   "loc": "Others",
+   "loc": "ร้าน Logo DD",
    "contact": "ร้าน Sushi Saryu",
    "contact_phone": "-",
    "notes": "ส่งป้ายเรซิ่น 2 ชิ้น",
    "shift": "บ่าย",
    "submitted": "46372.5717708333"
+  },
+  {
+   "id": "6987",
+   "date": "2026-12-16",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "K. Few",
+   "contact_phone": "02-080 1000 #2263",
+   "notes": "Inv. Alpea",
+   "shift": "บ่าย",
+   "submitted": "46372.5914236111"
+  },
+  {
+   "id": "6988",
+   "date": "2026-12-16",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 #2260",
+   "notes": "Inv. RCS",
+   "shift": "บ่าย",
+   "submitted": "46372.5969791667"
+  },
+  {
+   "id": "6989",
+   "date": "2026-12-16",
+   "dept": "Operation",
+   "requester": "วาสนา",
+   "phone": "021808984",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Khun Mhee BCAF",
+   "contact_phone": "-",
+   "notes": "ส่งบิล",
+   "shift": "บ่าย",
+   "submitted": "46372.5980439815"
   }
  ]
 }
