@@ -1,6 +1,6 @@
 {
- "generated_at": "16/12/2026 13:33 น.",
- "count": 6808,
+ "generated_at": "16/12/2026 13:49 น.",
+ "count": 6809,
  "records": [
   {
    "id": "1",
@@ -95313,6 +95313,20 @@
    "notes": "เอกสารลงนาม sm",
    "shift": "บ่าย",
    "submitted": "46372.563900463"
+  },
+  {
+   "id": "6986",
+   "date": "2026-12-17",
+   "dept": "Marketing",
+   "requester": "โบ",
+   "phone": "0624292244",
+   "task": "รับของและส่งต่อ",
+   "loc": "Others",
+   "contact": "ร้าน Sushi Saryu",
+   "contact_phone": "-",
+   "notes": "ส่งป้ายเรซิ่น 2 ชิ้น",
+   "shift": "บ่าย",
+   "submitted": "46372.5717708333"
   }
  ]
 }
