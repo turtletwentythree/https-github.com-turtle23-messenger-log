@@ -1,6 +1,6 @@
 {
  "generated_at": "16/12/2026 13:33 น.",
- "count": 6802,
+ "count": 6808,
  "records": [
   {
    "id": "1",
@@ -95229,6 +95229,90 @@
    "notes": "-",
    "shift": "บ่าย",
    "submitted": "46371.6097916667"
+  },
+  {
+   "id": "6980",
+   "date": "2026-12-16",
+   "dept": "Marketing",
+   "requester": "Mod",
+   "phone": "021808981",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P Koko",
+   "contact_phone": "0",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46372.5287037037"
+  },
+  {
+   "id": "6981",
+   "date": "2026-12-16",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Achi",
+   "contact_phone": "-",
+   "notes": "เช็คพี่จี้พี่ส้ม ส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46372.5039814815"
+  },
+  {
+   "id": "6982",
+   "date": "2026-12-16",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เฟิร์ส",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46372.5623032407"
+  },
+  {
+   "id": "6983",
+   "date": "2026-12-16",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV แก้ไข",
+   "shift": "บ่าย",
+   "submitted": "46372.562962963"
+  },
+  {
+   "id": "6984",
+   "date": "2026-12-16",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามพี่จี้ sm ส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46372.5632986111"
+  },
+  {
+   "id": "6985",
+   "date": "2026-12-16",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เกศ",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม sm",
+   "shift": "บ่าย",
+   "submitted": "46372.563900463"
   }
  ]
 }
