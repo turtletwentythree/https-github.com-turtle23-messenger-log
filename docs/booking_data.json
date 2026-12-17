@@ -1,6 +1,6 @@
 {
- "generated_at": "17/12/2026 14:37 น.",
- "count": 6819,
+ "generated_at": "17/12/2026 14:41 น.",
+ "count": 6820,
  "records": [
   {
    "id": "1",
@@ -95400,7 +95400,7 @@
   },
   {
    "id": "6992",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "dept": "Procurement",
    "requester": "๋JC",
    "phone": "02-180 8974",
@@ -95467,6 +95467,20 @@
    "notes": "ฝาก Chanel's voucher ให้ที่หน้าร้านค่ะ",
    "shift": "บ่าย",
    "submitted": "46373.4912962963"
+  },
+  {
+   "id": "6997",
+   "date": "2026-12-17",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Roi Chak Sam @ Langham",
+   "contact": "Chef ET",
+   "contact_phone": "-",
+   "notes": "casual reim",
+   "shift": "บ่าย",
+   "submitted": "46373.5711574074"
   }
  ]
 }
