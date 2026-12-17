@@ -1,6 +1,6 @@
 {
- "generated_at": "17/12/2026 06:31 น.",
- "count": 6812,
+ "generated_at": "17/12/2026 10:12 น.",
+ "count": 6817,
  "records": [
   {
    "id": "1",
@@ -95369,6 +95369,76 @@
    "notes": "ส่งบิล",
    "shift": "บ่าย",
    "submitted": "46372.5980439815"
+  },
+  {
+   "id": "6990",
+   "date": "2026-12-17",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46373.3824189815"
+  },
+  {
+   "id": "6991",
+   "date": "2026-12-17",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่ปุ้ย",
+   "contact_phone": "-",
+   "notes": "INV ทรู",
+   "shift": "เช้า",
+   "submitted": "46373.383125"
+  },
+  {
+   "id": "6992",
+   "date": "2026-12-17",
+   "dept": "Procurement",
+   "requester": "๋JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "คุณ ณัชชา",
+   "contact_phone": "02-180 8974",
+   "notes": "สรุปใบสั่งซื้อ และ เอกสารที่ขาดลายเซ็น",
+   "shift": "บ่าย",
+   "submitted": "46373.3898611111"
+  },
+  {
+   "id": "6993",
+   "date": "2026-12-17",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying",
+   "contact_phone": "-",
+   "notes": "เอกสารคำขอโอนเงิน",
+   "shift": "เช้า",
+   "submitted": "46373.3977199074"
+  },
+  {
+   "id": "6994",
+   "date": "2026-12-17",
+   "dept": "Marketing",
+   "requester": "mind",
+   "phone": "0985694192",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K' Gob Hr",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "เช้า",
+   "submitted": "46373.4163078704"
   }
  ]
 }
