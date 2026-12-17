@@ -1,6 +1,6 @@
 {
- "generated_at": "17/12/2026 10:12 น.",
- "count": 6817,
+ "generated_at": "17/12/2026 10:19 น.",
+ "count": 6818,
  "records": [
   {
    "id": "1",
@@ -95439,6 +95439,20 @@
    "notes": "",
    "shift": "เช้า",
    "submitted": "46373.4163078704"
+  },
+  {
+   "id": "6995",
+   "date": "2026-12-17",
+   "dept": "Marketing",
+   "requester": "โบ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "ร้าน Logo DD",
+   "contact": "ร้าน Logo DD",
+   "contact_phone": "-",
+   "notes": "'รับและส่งป้ายเรซิ่น 2 ชิ้น ที่ Sushi Saryu",
+   "shift": "เช้า",
+   "submitted": "46373.4270717593"
   }
  ]
 }
