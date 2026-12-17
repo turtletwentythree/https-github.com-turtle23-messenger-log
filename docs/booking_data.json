@@ -1,6 +1,6 @@
 {
- "generated_at": "17/12/2026 17:21 น.",
- "count": 6828,
+ "generated_at": "17/12/2026 23:44 น.",
+ "count": 6830,
  "records": [
   {
    "id": "1",
@@ -95593,6 +95593,34 @@
    "notes": "INV GR",
    "shift": "เช้า",
    "submitted": "46373.7162731482"
+  },
+  {
+   "id": "7006",
+   "date": "2026-12-18",
+   "dept": "Accounting",
+   "requester": "chef ET",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Gob HR",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "เช้า",
+   "submitted": "46373.7177546296"
+  },
+  {
+   "id": "7007",
+   "date": "2026-12-18",
+   "dept": "Project Development",
+   "requester": "wassana",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ลักษณ์",
+   "contact_phone": "-",
+   "notes": "เอกสารเมโม่ลงนาม",
+   "shift": "เช้า",
+   "submitted": "46373.7543171296"
   }
  ]
 }
