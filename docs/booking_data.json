@@ -1,6 +1,6 @@
 {
- "generated_at": "17/12/2026 14:41 น.",
- "count": 6820,
+ "generated_at": "17/12/2026 17:21 น.",
+ "count": 6828,
  "records": [
   {
    "id": "1",
@@ -95481,6 +95481,118 @@
    "notes": "casual reim",
    "shift": "บ่าย",
    "submitted": "46373.5711574074"
+  },
+  {
+   "id": "6998",
+   "date": "2026-12-18",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "GOWIN Dimsum",
+   "contact": "K.maysa",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม",
+   "shift": "เช้า",
+   "submitted": "46373.623287037"
+  },
+  {
+   "id": "6999",
+   "date": "2026-12-18",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "GOWIN Dimsum",
+   "contact": "K.maysa",
+   "contact_phone": "-",
+   "notes": "เอกสารเบิกเพิ่มเติม",
+   "shift": "เช้า",
+   "submitted": "46373.6241782407"
+  },
+  {
+   "id": "7000",
+   "date": "2026-12-18",
+   "dept": "Legal",
+   "requester": "เกรซ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "GOWIN Dimsum",
+   "contact": "K.maysa",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "เช้า",
+   "submitted": "46373.6246180556"
+  },
+  {
+   "id": "7001",
+   "date": "2026-12-18",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "เช้า",
+   "submitted": "46373.6251967593"
+  },
+  {
+   "id": "7002",
+   "date": "2026-12-18",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Achi",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "เช้า",
+   "submitted": "46373.6395023148"
+  },
+  {
+   "id": "7003",
+   "date": "2026-12-18",
+   "dept": "Executive",
+   "requester": "ฺBeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "เช้า",
+   "submitted": "46373.639837963"
+  },
+  {
+   "id": "7004",
+   "date": "2026-12-18",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P อ้อม",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46373.6408449074"
+  },
+  {
+   "id": "7005",
+   "date": "2026-12-18",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46373.7162731482"
   }
  ]
 }
