@@ -1,6 +1,6 @@
 {
- "generated_at": "17/12/2026 10:28 น.",
- "count": 6818,
+ "generated_at": "17/12/2026 14:24 น.",
+ "count": 6819,
  "records": [
   {
    "id": "1",
@@ -95453,6 +95453,20 @@
    "notes": "'รับและส่งป้ายเรซิ่น 2 ชิ้น ที่ Sushi Saryu",
    "shift": "เช้า",
    "submitted": "46373.4270717593"
+  },
+  {
+   "id": "6996",
+   "date": "2026-12-17",
+   "dept": "Marketing",
+   "requester": "Fai",
+   "phone": "061 398 1775",
+   "task": "ส่งเอกสาร",
+   "loc": "Roi Chak Sam @ Langham",
+   "contact": "อ้อม หมิว หรือ อาลัวร์",
+   "contact_phone": "0659460973",
+   "notes": "ฝาก Chanel's voucher ให้ที่หน้าร้านค่ะ",
+   "shift": "บ่าย",
+   "submitted": "46373.4912962963"
   }
  ]
 }
