@@ -1,6 +1,6 @@
 {
- "generated_at": "18/12/2026 14:49 น.",
- "count": 6845,
+ "generated_at": "18/12/2026 14:51 น.",
+ "count": 6846,
  "records": [
   {
    "id": "1",
@@ -95831,6 +95831,20 @@
    "notes": "Non-PO นิธิดา",
    "shift": "บ่าย",
    "submitted": "46374.6118865741"
+  },
+  {
+   "id": "7024",
+   "date": "2026-12-18",
+   "dept": "Finance",
+   "requester": "ตรีธนา (กอล์ฟ)",
+   "phone": "084-155-5758",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ Beam BCAF",
+   "contact_phone": "084-155-5758",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46374.6167708333"
   }
  ]
 }
