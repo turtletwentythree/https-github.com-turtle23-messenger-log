@@ -1,6 +1,6 @@
 {
- "generated_at": "18/12/2026 11:20 น.",
- "count": 6839,
+ "generated_at": "18/12/2026 14:49 น.",
+ "count": 6845,
  "records": [
   {
    "id": "1",
@@ -95747,6 +95747,90 @@
    "notes": "Inv. KINN1",
    "shift": "เช้า",
    "submitted": "46374.4346064815"
+  },
+  {
+   "id": "7018",
+   "date": "2026-12-18",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46374.5063773148"
+  },
+  {
+   "id": "7019",
+   "date": "2026-12-18",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ อ้อม",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46374.5068518519"
+  },
+  {
+   "id": "7020",
+   "date": "2026-12-18",
+   "dept": "Marketing",
+   "requester": "โบค่ะ",
+   "phone": "0624292244",
+   "task": "ส่งเอกสาร",
+   "loc": "Roi Chak Sam @ Langham",
+   "contact": "อาลัว",
+   "contact_phone": "0902562187",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46374.5128240741"
+  },
+  {
+   "id": "7021",
+   "date": "2026-12-18",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 # 2260",
+   "notes": "Inv. RCS",
+   "shift": "บ่าย",
+   "submitted": "46374.5884490741"
+  },
+  {
+   "id": "7022",
+   "date": "2026-12-18",
+   "dept": "Marketing",
+   "requester": "Pap",
+   "phone": "099-256-3655",
+   "task": "อื่นๆ",
+   "loc": "Others",
+   "contact": "ร้านกระดาษ",
+   "contact_phone": "02-221-1234, 02-623-1167, 084-021-2344",
+   "notes": "รับกระดาษ จ่ายตังแล้ว",
+   "shift": "บ่าย",
+   "submitted": "46374.5900115741"
+  },
+  {
+   "id": "7023",
+   "date": "2026-12-18",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ โก้",
+   "contact_phone": "02-080 1000 #2255",
+   "notes": "Non-PO นิธิดา",
+   "shift": "บ่าย",
+   "submitted": "46374.6118865741"
   }
  ]
 }
