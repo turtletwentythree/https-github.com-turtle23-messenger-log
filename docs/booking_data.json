@@ -1,6 +1,6 @@
 {
- "generated_at": "21/12/2026 09:22 น.",
- "count": 6846,
+ "generated_at": "21/12/2026 10:35 น.",
+ "count": 6853,
  "records": [
   {
    "id": "1",
@@ -95845,6 +95845,104 @@
    "notes": "",
    "shift": "บ่าย",
    "submitted": "46374.6167708333"
+  },
+  {
+   "id": "7025",
+   "date": "2026-12-21",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ อชิ",
+   "contact_phone": "02-080 1000 # 2287",
+   "notes": "Petty Cash KINN1",
+   "shift": "เช้า",
+   "submitted": "46377.3796527778"
+  },
+  {
+   "id": "7026",
+   "date": "2026-12-21",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ นุ่น",
+   "contact_phone": "02-080 1000",
+   "notes": "ค่าน้ำ W-BKK",
+   "shift": "เช้า",
+   "submitted": "46377.3876736111"
+  },
+  {
+   "id": "7027",
+   "date": "2026-12-21",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ เอิร์ธ",
+   "contact_phone": "02-080 1000 # 2298",
+   "notes": "Inv. KTT",
+   "shift": "เช้า",
+   "submitted": "46377.3884953704"
+  },
+  {
+   "id": "7028",
+   "date": "2026-12-21",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ เอิร์ธ",
+   "contact_phone": "02-080 1000 # 2298",
+   "notes": "เอกสารตัวจริง Thipaka",
+   "shift": "เช้า",
+   "submitted": "46377.4043402778"
+  },
+  {
+   "id": "7029",
+   "date": "2026-12-21",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BK Salon สาธุประดิษฐ์",
+   "contact": "K.Maysa",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสารจาก BCAF เสนอ Chef Ton ลงนามค่ะ",
+   "shift": "บ่าย",
+   "submitted": "46377.4090740741"
+  },
+  {
+   "id": "7030",
+   "date": "2026-12-21",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "INV แก้ไข",
+   "shift": "เช้า",
+   "submitted": "46377.4210532407"
+  },
+  {
+   "id": "7031",
+   "date": "2026-12-21",
+   "dept": "Marketing",
+   "requester": "Pap",
+   "phone": "099-256-3655",
+   "task": "รับเอกสาร",
+   "loc": "Others",
+   "contact": "Boka Shop",
+   "contact_phone": "0841464699",
+   "notes": "รับของ",
+   "shift": "เช้า",
+   "submitted": "46377.4096064815"
   }
  ]
 }
