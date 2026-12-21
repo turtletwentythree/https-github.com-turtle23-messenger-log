@@ -1,6 +1,6 @@
 {
- "generated_at": "21/12/2026 10:35 น.",
- "count": 6853,
+ "generated_at": "21/12/2026 14:51 น.",
+ "count": 6861,
  "records": [
   {
    "id": "1",
@@ -95943,6 +95943,118 @@
    "notes": "รับของ",
    "shift": "เช้า",
    "submitted": "46377.4096064815"
+  },
+  {
+   "id": "7032",
+   "date": "2026-12-21",
+   "dept": "Operation",
+   "requester": "Wassana",
+   "phone": "021808984",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณหมี BCAF",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสาร Cycle of payment RCS Project",
+   "shift": "บ่าย",
+   "submitted": "46377.4918402778"
+  },
+  {
+   "id": "7033",
+   "date": "2026-12-21",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "N'Achi-BCAF",
+   "contact_phone": "-",
+   "notes": "ส่งเช็คลงนามคืนน้องอชิค่ะ",
+   "shift": "บ่าย",
+   "submitted": "46377.4099074074"
+  },
+  {
+   "id": "7034",
+   "date": "2026-12-21",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P'KoKo-BCAF",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสาร Non-PO ให้พี่โก้ค่ะ",
+   "shift": "บ่าย",
+   "submitted": "46377.5062268519"
+  },
+  {
+   "id": "7035",
+   "date": "2026-12-21",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "0823557542",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณมน",
+   "contact_phone": "0815629497",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46377.5669444444"
+  },
+  {
+   "id": "7036",
+   "date": "2026-12-22",
+   "dept": "Marketing",
+   "requester": "mind",
+   "phone": "0985694192",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "น้องเกด",
+   "contact_phone": "0920924455",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46377.5706828704"
+  },
+  {
+   "id": "7037",
+   "date": "2026-12-21",
+   "dept": "Marketing",
+   "requester": "ฝ้าย",
+   "phone": "ฝ้าย 061 398 1775",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.คุณเอมเลขาคุณส้มธิดา",
+   "contact_phone": "ไม่มีค่ะ",
+   "notes": "เอกสารเสนอคุูณส้ม ธิดา ลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46377.5745949074"
+  },
+  {
+   "id": "7038",
+   "date": "2026-12-21",
+   "dept": "Project Development",
+   "requester": "โดม ปวริศร์",
+   "phone": "0629352466",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้ BCAF",
+   "contact_phone": "-",
+   "notes": "NON PO - T23",
+   "shift": "บ่าย",
+   "submitted": "46377.5964236111"
+  },
+  {
+   "id": "7039",
+   "date": "2026-12-21",
+   "dept": "Procurement",
+   "requester": "แนน",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46377.6084490741"
   }
  ]
 }
