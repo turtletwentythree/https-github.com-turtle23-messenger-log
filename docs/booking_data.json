@@ -1,6 +1,6 @@
 {
- "generated_at": "22/12/2026 10:27 น.",
- "count": 6873,
+ "generated_at": "22/12/2026 10:39 น.",
+ "count": 6877,
  "records": [
   {
    "id": "1",
@@ -96223,6 +96223,62 @@
    "notes": "INV GR",
    "shift": "เช้า",
    "submitted": "46378.4339930556"
+  },
+  {
+   "id": "7052",
+   "date": "2026-12-22",
+   "dept": "Marketing",
+   "requester": "Mind",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "cimone",
+   "contact_phone": "-",
+   "notes": "จาน",
+   "shift": "บ่าย",
+   "submitted": "46378.4343865741"
+  },
+  {
+   "id": "7053",
+   "date": "2026-12-22",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เฟิร์ส",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "เช้า",
+   "submitted": "46378.4418518519"
+  },
+  {
+   "id": "7054",
+   "date": "2026-12-22",
+   "dept": "Operation",
+   "requester": "KOy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "HR t23",
+   "contact_phone": "-",
+   "notes": "OT",
+   "shift": "เช้า",
+   "submitted": "46378.4424305556"
+  },
+  {
+   "id": "7055",
+   "date": "2026-12-22",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying",
+   "contact_phone": "-",
+   "notes": "เอกสารเชฟลงนามส่งคืน",
+   "shift": "เช้า",
+   "submitted": "46378.4426967593"
   }
  ]
 }
