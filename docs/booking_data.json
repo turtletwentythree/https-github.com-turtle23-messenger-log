@@ -1,6 +1,6 @@
 {
- "generated_at": "22/12/2026 14:10 น.",
- "count": 6883,
+ "generated_at": "22/12/2026 14:41 น.",
+ "count": 6884,
  "records": [
   {
    "id": "1",
@@ -96363,6 +96363,20 @@
    "notes": "หัก ณ ที่จ่าย",
    "shift": "บ่าย",
    "submitted": "46378.5662037037"
+  },
+  {
+   "id": "7063",
+   "date": "2026-12-22",
+   "dept": "IT",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม jj rk",
+   "shift": "บ่าย",
+   "submitted": "46378.5942592593"
   }
  ]
 }
