@@ -1,6 +1,6 @@
 {
- "generated_at": "22/12/2026 11:32 น.",
- "count": 6877,
+ "generated_at": "22/12/2026 13:56 น.",
+ "count": 6883,
  "records": [
   {
    "id": "1",
@@ -96067,7 +96067,7 @@
    "contact": "K. Mhee Bcaf",
    "contact_phone": "0",
    "notes": "ส่งเอกสาร reimburse",
-   "shift": "เช้า",
+   "shift": "บ่าย",
    "submitted": "46377.7484259259"
   },
   {
@@ -96279,6 +96279,90 @@
    "notes": "เอกสารเชฟลงนามส่งคืน",
    "shift": "เช้า",
    "submitted": "46378.4426967593"
+  },
+  {
+   "id": "7056",
+   "date": "2026-12-22",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "บ่าย",
+   "submitted": "46378.4430902778"
+  },
+  {
+   "id": "7057",
+   "date": "2026-12-22",
+   "dept": "Human Resources",
+   "requester": "pare HR",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Kronos (Sushi Saryu)",
+   "contact": "K.mook",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46378.4954513889"
+  },
+  {
+   "id": "7058",
+   "date": "2026-12-22",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46378.4958101852"
+  },
+  {
+   "id": "7059",
+   "date": "2026-12-22",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P อ้อม",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46378.5018634259"
+  },
+  {
+   "id": "7060",
+   "date": "2026-12-22",
+   "dept": "Marketing",
+   "requester": "Fai",
+   "phone": "0613981775",
+   "task": "อื่นๆ",
+   "loc": "BTSV Fl.G",
+   "contact": "แอนนี่",
+   "contact_phone": "0909918039",
+   "notes": "ส่งของให้คุณแอนนี่ ตึกนอร์ท ชั้นG",
+   "shift": "บ่าย",
+   "submitted": "46378.5381828704"
+  },
+  {
+   "id": "7061",
+   "date": "2026-12-22",
+   "dept": "Accounting",
+   "requester": "มิ้น",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "P นิล",
+   "contact_phone": "-",
+   "notes": "หัก ณ ที่จ่าย",
+   "shift": "บ่าย",
+   "submitted": "46378.5662037037"
   }
  ]
 }
