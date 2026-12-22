@@ -1,6 +1,6 @@
 {
- "generated_at": "22/12/2026 10:07 น.",
- "count": 6871,
+ "generated_at": "22/12/2026 10:27 น.",
+ "count": 6873,
  "records": [
   {
    "id": "1",
@@ -96195,6 +96195,34 @@
    "notes": "",
    "shift": "เช้า",
    "submitted": "46378.4151851852"
+  },
+  {
+   "id": "7050",
+   "date": "2026-12-22",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46378.4171412037"
+  },
+  {
+   "id": "7051",
+   "date": "2026-12-22",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P นุ้น",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46378.4339930556"
   }
  ]
 }
