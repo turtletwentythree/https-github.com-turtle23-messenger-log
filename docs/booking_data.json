@@ -1,6 +1,6 @@
 {
- "generated_at": "23/12/2026 10:41 น.",
- "count": 6901,
+ "generated_at": "23/12/2026 13:31 น.",
+ "count": 6909,
  "records": [
   {
    "id": "1",
@@ -96615,6 +96615,118 @@
    "notes": "จาน เเละ กรอบรูป",
    "shift": "เช้า",
    "submitted": "46379.4442824074"
+  },
+  {
+   "id": "7081",
+   "date": "2026-12-23",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "เช้า",
+   "submitted": "46379.4450694444"
+  },
+  {
+   "id": "7082",
+   "date": "2026-12-23",
+   "dept": "Marketing",
+   "requester": "Fai",
+   "phone": "081 398 1775",
+   "task": "ส่งเอกสาร",
+   "loc": "Others",
+   "contact": "0638962962 เก่ง",
+   "contact_phone": "0638962962 เก่ง",
+   "notes": "ส่งเอกสารใบเสร็จรับเงิน Hamper ของคุณเจ",
+   "shift": "บ่าย",
+   "submitted": "46379.4747453704"
+  },
+  {
+   "id": "7083",
+   "date": "2026-12-23",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P pare",
+   "contact_phone": "-",
+   "notes": "ประกันสังคม",
+   "shift": "บ่าย",
+   "submitted": "46379.4615740741"
+  },
+  {
+   "id": "7084",
+   "date": "2026-12-23",
+   "dept": "Marketing",
+   "requester": "Sastra Sangain",
+   "phone": "0855979993",
+   "task": "ส่งเอกสาร",
+   "loc": "Roi Chak Sam @ Langham",
+   "contact": "K.Aom",
+   "contact_phone": "0636638541",
+   "notes": "เอกสารออม",
+   "shift": "บ่าย",
+   "submitted": "46378.7376967593"
+  },
+  {
+   "id": "7085",
+   "date": "2026-12-23",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying",
+   "contact_phone": "-",
+   "notes": "reim rcs",
+   "shift": "บ่าย",
+   "submitted": "46379.4891435185"
+  },
+  {
+   "id": "7086",
+   "date": "2026-12-23",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Ying Bcaf",
+   "contact_phone": "-",
+   "notes": "Casual Alpea 15-18",
+   "shift": "บ่าย",
+   "submitted": "46379.5581134259"
+  },
+  {
+   "id": "7087",
+   "date": "2026-12-23",
+   "dept": "Executive",
+   "requester": "Beeb",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "บ่าย",
+   "submitted": "46379.5613310185"
+  },
+  {
+   "id": "7088",
+   "date": "2026-12-23",
+   "dept": "Human Resources",
+   "requester": "P pare",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Lawoi",
+   "contact": "P mai lawoi",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46379.561724537"
   }
  ]
 }
