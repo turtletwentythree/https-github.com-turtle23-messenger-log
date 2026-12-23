@@ -1,6 +1,6 @@
 {
- "generated_at": "23/12/2026 16:37 น.",
- "count": 6921,
+ "generated_at": "23/12/2026 21:23 น.",
+ "count": 6922,
  "records": [
   {
    "id": "1",
@@ -96895,6 +96895,20 @@
    "notes": "รับเอกสารที่ห้องเมอร์",
    "shift": "บ่าย",
    "submitted": "46379.6293171296"
+  },
+  {
+   "id": "7101",
+   "date": "2026-12-23",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Beam",
+   "contact_phone": "-",
+   "notes": "ใบวางบิล",
+   "shift": "บ่าย",
+   "submitted": "46379.6325115741"
   }
  ]
 }
