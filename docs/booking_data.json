@@ -1,6 +1,6 @@
 {
- "generated_at": "23/12/2026 13:31 น.",
- "count": 6909,
+ "generated_at": "23/12/2026 13:43 น.",
+ "count": 6911,
  "records": [
   {
    "id": "1",
@@ -96727,6 +96727,34 @@
    "notes": "เอกสาร",
    "shift": "บ่าย",
    "submitted": "46379.561724537"
+  },
+  {
+   "id": "7089",
+   "date": "2026-12-23",
+   "dept": "Procurement",
+   "requester": "วรรณ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Roi Chak Sam @ Langham",
+   "contact": "K.aom",
+   "contact_phone": "-",
+   "notes": "จาน 10 ใบ และเซ็นเอกสารเเละรอรับกลับ",
+   "shift": "บ่าย",
+   "submitted": "46379.5648611111"
+  },
+  {
+   "id": "7090",
+   "date": "2026-12-23",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying",
+   "contact_phone": "-",
+   "notes": "petty cash Rcs KTT",
+   "shift": "บ่าย",
+   "submitted": "46379.5698148148"
   }
  ]
 }
