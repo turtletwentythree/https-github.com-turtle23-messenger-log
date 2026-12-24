@@ -1,6 +1,6 @@
 {
- "generated_at": "24/12/2026 10:26 น.",
- "count": 6925,
+ "generated_at": "24/12/2026 13:00 น.",
+ "count": 6931,
  "records": [
   {
    "id": "1",
@@ -96951,6 +96951,90 @@
    "notes": "เอกสารลงนามส่งคืน",
    "shift": "เช้า",
    "submitted": "46380.4204050926"
+  },
+  {
+   "id": "7105",
+   "date": "2026-12-24",
+   "dept": "Operation",
+   "requester": "วาสนา",
+   "phone": "021808984",
+   "task": "ส่งเอกสารและรอรับกลับ",
+   "loc": "Lawoi",
+   "contact": "Chef Ton",
+   "contact_phone": "-",
+   "notes": "เซ็นเอกสารและรอรับกลับ",
+   "shift": "บ่าย",
+   "submitted": "46380.4755439815"
+  },
+  {
+   "id": "7106",
+   "date": "2026-12-24",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Achi",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46380.5036689815"
+  },
+  {
+   "id": "7107",
+   "date": "2026-12-24",
+   "dept": "Project Development",
+   "requester": "PJ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "reim",
+   "shift": "บ่าย",
+   "submitted": "46380.5075810185"
+  },
+  {
+   "id": "7108",
+   "date": "2026-12-24",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "หลานยายนุสรา (Baan Turtle)",
+   "contact": "เชฟต้น",
+   "contact_phone": "-",
+   "notes": "เอกวารลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46380.507974537"
+  },
+  {
+   "id": "7109",
+   "date": "2026-12-24",
+   "dept": "Executive",
+   "requester": "BeeB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "--",
+   "notes": "non po",
+   "shift": "บ่าย",
+   "submitted": "46380.5086111111"
+  },
+  {
+   "id": "7110",
+   "date": "2026-12-24",
+   "dept": "Project Development",
+   "requester": "Ky",
+   "phone": "0659657846",
+   "task": "รับของและส่งต่อ",
+   "loc": "The Unicorn",
+   "contact": "P.Koko",
+   "contact_phone": "-",
+   "notes": "-",
+   "shift": "บ่าย",
+   "submitted": "46372.4933333333"
   }
  ]
 }
