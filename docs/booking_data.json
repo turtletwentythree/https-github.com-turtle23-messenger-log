@@ -1,6 +1,6 @@
 {
- "generated_at": "24/12/2026 14:05 น.",
- "count": 6941,
+ "generated_at": "24/12/2026 14:10 น.",
+ "count": 6942,
  "records": [
   {
    "id": "1",
@@ -97175,6 +97175,20 @@
    "notes": "ส่งเอกสารเบิกของบริษัท Thermedez",
    "shift": "บ่าย",
    "submitted": "46380.5821527778"
+  },
+  {
+   "id": "7121",
+   "date": "2026-12-24",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เอิร์ธ",
+   "contact_phone": "-",
+   "notes": "SCB",
+   "shift": "บ่าย",
+   "submitted": "46380.5898842593"
   }
  ]
 }
