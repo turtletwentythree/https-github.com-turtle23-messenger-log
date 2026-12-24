@@ -1,6 +1,6 @@
 {
- "generated_at": "24/12/2026 14:10 น.",
- "count": 6942,
+ "generated_at": "24/12/2026 20:39 น.",
+ "count": 6946,
  "records": [
   {
    "id": "1",
@@ -97189,6 +97189,62 @@
    "notes": "SCB",
    "shift": "บ่าย",
    "submitted": "46380.5898842593"
+  },
+  {
+   "id": "7122",
+   "date": "2026-12-24",
+   "dept": "Human Resources",
+   "requester": "Pattiya H.",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BK Salon สาธุประดิษฐ์",
+   "contact": "K.Maysa",
+   "contact_phone": "-",
+   "notes": "้ิ้เอกสารเสนอเชฟต้นลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46380.5994097222"
+  },
+  {
+   "id": "7123",
+   "date": "2026-12-25",
+   "dept": "Marketing",
+   "requester": "Sastra (PER)",
+   "phone": "0855979993",
+   "task": "ส่งเอกสาร",
+   "loc": "Roi Chak Sam @ Langham",
+   "contact": "AOM",
+   "contact_phone": "0636638541",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46379.498587963"
+  },
+  {
+   "id": "7124",
+   "date": "2026-12-25",
+   "dept": "Accounting",
+   "requester": "หมี",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Roi Chak Sam @ Langham",
+   "contact": "K.aom rcs",
+   "contact_phone": "-",
+   "notes": "เอกสารเเนบเบิก",
+   "shift": "บ่าย",
+   "submitted": "46380.5903935185"
+  },
+  {
+   "id": "7125",
+   "date": "2026-12-25",
+   "dept": "Operation",
+   "requester": "koy",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "K.natcha",
+   "contact_phone": "-",
+   "notes": "เอกสารเชฟลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46380.6485185185"
   }
  ]
 }
