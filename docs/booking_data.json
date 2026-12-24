@@ -1,6 +1,6 @@
 {
- "generated_at": "24/12/2026 14:03 น.",
- "count": 6940,
+ "generated_at": "24/12/2026 14:05 น.",
+ "count": 6941,
  "records": [
   {
    "id": "1",
@@ -97161,6 +97161,20 @@
    "notes": "เมนู",
    "shift": "บ่าย",
    "submitted": "46380.5848842593"
+  },
+  {
+   "id": "7120",
+   "date": "2026-12-24",
+   "dept": "Operation",
+   "requester": "Wassana",
+   "phone": "021808984",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P'Koko BCAF",
+   "contact_phone": "-",
+   "notes": "ส่งเอกสารเบิกของบริษัท Thermedez",
+   "shift": "บ่าย",
+   "submitted": "46380.5821527778"
   }
  ]
 }
