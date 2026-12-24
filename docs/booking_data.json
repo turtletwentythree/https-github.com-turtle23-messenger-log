@@ -1,6 +1,6 @@
 {
- "generated_at": "24/12/2026 07:10 น.",
- "count": 6922,
+ "generated_at": "24/12/2026 10:16 น.",
+ "count": 6925,
  "records": [
   {
    "id": "1",
@@ -94769,20 +94769,6 @@
    "submitted": "46371.4247106481"
   },
   {
-   "id": "6947",
-   "date": "2026-12-16",
-   "dept": "Accounting",
-   "requester": "ฟิวส์",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "Alpea",
-   "contact": "K.natcha",
-   "contact_phone": "-",
-   "notes": "INV  immoble",
-   "shift": "บ่าย",
-   "submitted": "46371.4517361111"
-  },
-  {
    "id": "6948",
    "date": "2026-12-15",
    "dept": "Operation",
@@ -95035,6 +95021,20 @@
    "submitted": "46371.6366898148"
   },
   {
+   "id": "6947",
+   "date": "2026-12-16",
+   "dept": "Accounting",
+   "requester": "ฟิวส์",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "K.natcha",
+   "contact_phone": "-",
+   "notes": "INV  immoble",
+   "shift": "บ่าย",
+   "submitted": "46371.4517361111"
+  },
+  {
    "id": "6966",
    "date": "2026-12-16",
    "dept": "Project Development",
@@ -95217,20 +95217,6 @@
    "submitted": "46372.4318287037"
   },
   {
-   "id": "6979",
-   "date": "2026-12-17",
-   "dept": "Project Development",
-   "requester": "Ky",
-   "phone": "0659657846",
-   "task": "รับของมาที่ออฟฟิศ",
-   "loc": "BTSV l North, 35F",
-   "contact": "Anny",
-   "contact_phone": "0909918039",
-   "notes": "รับซอส 2 หลอดจากคุณแอนนี่ มาให้กี้หรือฝ้ายที่ T23 Office ค่ะ",
-   "shift": "เช้า",
-   "submitted": "46371.6097916667"
-  },
-  {
    "id": "6980",
    "date": "2026-12-16",
    "dept": "Marketing",
@@ -95315,20 +95301,6 @@
    "submitted": "46372.563900463"
   },
   {
-   "id": "6986",
-   "date": "2026-12-17",
-   "dept": "Marketing",
-   "requester": "โบ",
-   "phone": "0624292244",
-   "task": "รับของและส่งต่อ",
-   "loc": "ร้าน Logo DD",
-   "contact": "ร้าน Sushi Saryu",
-   "contact_phone": "-",
-   "notes": "ส่งป้ายเรซิ่น 2 ชิ้น",
-   "shift": "บ่าย",
-   "submitted": "46372.5717708333"
-  },
-  {
    "id": "6987",
    "date": "2026-12-16",
    "dept": "Procurement",
@@ -95369,6 +95341,34 @@
    "notes": "ส่งบิล",
    "shift": "บ่าย",
    "submitted": "46372.5980439815"
+  },
+  {
+   "id": "6979",
+   "date": "2026-12-17",
+   "dept": "Project Development",
+   "requester": "Ky",
+   "phone": "0659657846",
+   "task": "รับของมาที่ออฟฟิศ",
+   "loc": "BTSV l North, 35F",
+   "contact": "Anny",
+   "contact_phone": "0909918039",
+   "notes": "รับซอส 2 หลอดจากคุณแอนนี่ มาให้กี้หรือฝ้ายที่ T23 Office ค่ะ",
+   "shift": "เช้า",
+   "submitted": "46371.6097916667"
+  },
+  {
+   "id": "6986",
+   "date": "2026-12-17",
+   "dept": "Marketing",
+   "requester": "โบ",
+   "phone": "0624292244",
+   "task": "รับของและส่งต่อ",
+   "loc": "ร้าน Logo DD",
+   "contact": "ร้าน Sushi Saryu",
+   "contact_phone": "-",
+   "notes": "ส่งป้ายเรซิ่น 2 ชิ้น",
+   "shift": "บ่าย",
+   "submitted": "46372.5717708333"
   },
   {
    "id": "6990",
@@ -96379,20 +96379,6 @@
    "submitted": "46378.5942592593"
   },
   {
-   "id": "7064",
-   "date": "2026-12-24",
-   "dept": "Operation",
-   "requester": "Lyn",
-   "phone": "-",
-   "task": "รับเอกสาร",
-   "loc": "Kappo Takashi S38",
-   "contact": "Lucky",
-   "contact_phone": "-",
-   "notes": "",
-   "shift": "บ่าย",
-   "submitted": "46378.7275"
-  },
-  {
    "id": "7065",
    "date": "2026-12-23",
    "dept": "Marketing",
@@ -96799,48 +96785,6 @@
    "submitted": "46379.5762268519"
   },
   {
-   "id": "7094",
-   "date": "2026-12-24",
-   "dept": "Marketing",
-   "requester": "Pap",
-   "phone": "099-256-3655",
-   "task": "รับเอกสาร",
-   "loc": "Others",
-   "contact": "เอก",
-   "contact_phone": "083-430-7707",
-   "notes": "รับสติ๊กเกอร์",
-   "shift": "บ่าย",
-   "submitted": "46379.6142361111"
-  },
-  {
-   "id": "7095",
-   "date": "2026-12-24",
-   "dept": "Marketing",
-   "requester": "Pap",
-   "phone": "099-256-3655",
-   "task": "ส่งเอกสาร",
-   "loc": "Kappo Takashi S38",
-   "contact": "ลัคกี้",
-   "contact_phone": "061 172 2598",
-   "notes": "ส่งเมนู Christmas",
-   "shift": "บ่าย",
-   "submitted": "46379.6211921296"
-  },
-  {
-   "id": "7096",
-   "date": "2026-12-23",
-   "dept": "Finance",
-   "requester": "AB",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "K.Beam Legal",
-   "contact_phone": "-",
-   "notes": "เอกสารลงนาม",
-   "shift": "บ่าย",
-   "submitted": "46379.6179513889"
-  },
-  {
    "id": "7097",
    "date": "2026-12-23",
    "dept": "Procurement",
@@ -96909,6 +96853,104 @@
    "notes": "ใบวางบิล",
    "shift": "บ่าย",
    "submitted": "46379.6325115741"
+  },
+  {
+   "id": "7064",
+   "date": "2026-12-24",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "-",
+   "task": "รับเอกสาร",
+   "loc": "Kappo Takashi S38",
+   "contact": "Lucky",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46378.7275"
+  },
+  {
+   "id": "7094",
+   "date": "2026-12-24",
+   "dept": "Marketing",
+   "requester": "Pap",
+   "phone": "099-256-3655",
+   "task": "รับเอกสาร",
+   "loc": "Others",
+   "contact": "เอก",
+   "contact_phone": "083-430-7707",
+   "notes": "รับสติ๊กเกอร์",
+   "shift": "บ่าย",
+   "submitted": "46379.6142361111"
+  },
+  {
+   "id": "7095",
+   "date": "2026-12-24",
+   "dept": "Marketing",
+   "requester": "Pap",
+   "phone": "099-256-3655",
+   "task": "ส่งเอกสาร",
+   "loc": "Kappo Takashi S38",
+   "contact": "ลัคกี้",
+   "contact_phone": "061 172 2598",
+   "notes": "ส่งเมนู Christmas",
+   "shift": "บ่าย",
+   "submitted": "46379.6211921296"
+  },
+  {
+   "id": "7096",
+   "date": "2026-12-24",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Beam Legal",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46379.6179513889"
+  },
+  {
+   "id": "7102",
+   "date": "2026-12-24",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หมี",
+   "contact_phone": "02-080 1000 #2260",
+   "notes": "ใบเสร็จรับเงิน Hisshop",
+   "shift": "เช้า",
+   "submitted": "46380.3425578704"
+  },
+  {
+   "id": "7103",
+   "date": "2026-12-24",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ หญิง",
+   "contact_phone": "02-080 1000",
+   "notes": "ใบเสร็จรับเงินจากคุณ ออม",
+   "shift": "เช้า",
+   "submitted": "46380.3433217593"
+  },
+  {
+   "id": "7104",
+   "date": "2026-12-24",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P pare",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "เช้า",
+   "submitted": "46380.4204050926"
   }
  ]
 }
