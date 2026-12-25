@@ -1,6 +1,6 @@
 {
- "generated_at": "25/12/2026 13:14 น.",
- "count": 6974,
+ "generated_at": "25/12/2026 13:28 น.",
+ "count": 6977,
  "records": [
   {
    "id": "1",
@@ -97637,6 +97637,48 @@
    "notes": "เอกสารอนุญาตสุรา",
    "shift": "บ่าย",
    "submitted": "46381.5286805556"
+  },
+  {
+   "id": "7155",
+   "date": "2026-12-25",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "เอกสารลงนามส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46381.5588425926"
+  },
+  {
+   "id": "7156",
+   "date": "2026-12-25",
+   "dept": "Project Development",
+   "requester": "ying t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "Legal admin",
+   "contact_phone": "-",
+   "notes": "ประทับตรา RCS",
+   "shift": "บ่าย",
+   "submitted": "46381.5591319444"
+  },
+  {
+   "id": "7157",
+   "date": "2026-12-25",
+   "dept": "Procurement",
+   "requester": "uraiwan",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P mint",
+   "contact_phone": "-",
+   "notes": "cash advane",
+   "shift": "บ่าย",
+   "submitted": "46381.5609722222"
   }
  ]
 }
