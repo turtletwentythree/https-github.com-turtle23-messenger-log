@@ -1,6 +1,6 @@
 {
- "generated_at": "25/12/2026 11:11 น.",
- "count": 6967,
+ "generated_at": "25/12/2026 13:14 น.",
+ "count": 6974,
  "records": [
   {
    "id": "1",
@@ -95847,6 +95847,20 @@
    "submitted": "46374.6167708333"
   },
   {
+   "id": "7128",
+   "date": "2026-12-18",
+   "dept": "Procurement",
+   "requester": "๋JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ อ้อม",
+   "contact_phone": "02-080 1000 #2238",
+   "notes": "Non-PO การไฟฟ้า - MPZ",
+   "shift": "เช้า",
+   "submitted": "46381.3665625"
+  },
+  {
    "id": "7025",
    "date": "2026-12-21",
    "dept": "Procurement",
@@ -95987,20 +96001,6 @@
    "submitted": "46377.5062268519"
   },
   {
-   "id": "7035",
-   "date": "2026-12-21",
-   "dept": "Finance",
-   "requester": "AB",
-   "phone": "0823557542",
-   "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "คุณมน",
-   "contact_phone": "0815629497",
-   "notes": "",
-   "shift": "บ่าย",
-   "submitted": "46377.5669444444"
-  },
-  {
    "id": "7036",
    "date": "2026-12-22",
    "dept": "Marketing",
@@ -96013,6 +96013,20 @@
    "notes": "",
    "shift": "บ่าย",
    "submitted": "46377.5706828704"
+  },
+  {
+   "id": "7035",
+   "date": "2026-12-21",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "0823557542",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณมน",
+   "contact_phone": "0815629497",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46377.5669444444"
   },
   {
    "id": "7037",
@@ -97275,20 +97289,6 @@
    "submitted": "46380.6508101852"
   },
   {
-   "id": "7128",
-   "date": "2026-12-18",
-   "dept": "Procurement",
-   "requester": "๋JC",
-   "phone": "02-180 8974",
-   "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "คุณ อ้อม",
-   "contact_phone": "02-080 1000 #2238",
-   "notes": "Non-PO การไฟฟ้า - MPZ",
-   "shift": "เช้า",
-   "submitted": "46381.3665625"
-  },
-  {
    "id": "7129",
    "date": "2026-12-25",
    "dept": "Procurement",
@@ -97494,7 +97494,7 @@
    "loc": "Alpea",
    "contact": "k.natcha",
    "contact_phone": "-",
-   "notes": "เอกสารเชฟลงนาม",
+   "notes": "เอกสารเชฟลงนาม 2 ซอง",
    "shift": "บ่าย",
    "submitted": "46381.4576041667"
   },
@@ -97539,6 +97539,104 @@
    "notes": "ใบเสร็จค่าน้ำไฟ",
    "shift": "บ่าย",
    "submitted": "46381.4602083333"
+  },
+  {
+   "id": "7148",
+   "date": "2026-12-25",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เอิร์ธ",
+   "contact_phone": "-",
+   "notes": "SCB คนทะเล 2 ฉบับ",
+   "shift": "บ่าย",
+   "submitted": "46381.4909722222"
+  },
+  {
+   "id": "7149",
+   "date": "2026-12-25",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "non po",
+   "shift": "บ่าย",
+   "submitted": "46381.491400463"
+  },
+  {
+   "id": "7150",
+   "date": "2026-12-25",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "K.natcha",
+   "contact_phone": "-",
+   "notes": "เอกสารเชฟลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46381.5014814815"
+  },
+  {
+   "id": "7151",
+   "date": "2026-12-25",
+   "dept": "Procurement",
+   "requester": "แนน จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "K.นิล",
+   "contact_phone": "-",
+   "notes": "ฝากของให้พี่นิล  1 กล่อง",
+   "shift": "บ่าย",
+   "submitted": "46381.5040972222"
+  },
+  {
+   "id": "7152",
+   "date": "2026-12-25",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46381.5276736111"
+  },
+  {
+   "id": "7153",
+   "date": "2026-12-25",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P นุ่น",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "บ่าย",
+   "submitted": "46381.5281944444"
+  },
+  {
+   "id": "7154",
+   "date": "2026-12-25",
+   "dept": "Project Development",
+   "requester": "ying T23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Roi Chak Sam @ Langham",
+   "contact": "K.Aom RCS",
+   "contact_phone": "-",
+   "notes": "เอกสารอนุญาตสุรา",
+   "shift": "บ่าย",
+   "submitted": "46381.5286805556"
   }
  ]
 }
