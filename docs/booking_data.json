@@ -1,6 +1,6 @@
 {
- "generated_at": "25/12/2026 14:00 น.",
- "count": 6981,
+ "generated_at": "25/12/2026 17:56 น.",
+ "count": 6980,
  "records": [
   {
    "id": "1",
@@ -97502,7 +97502,7 @@
    "id": "7145",
    "date": "2026-12-25",
    "dept": "Accounting",
-   "requester": "Achi",
+   "requester": "Achi และ โบ",
    "phone": "-",
    "task": "ส่งเอกสาร",
    "loc": "Kronos (Sushi Saryu)",
@@ -97665,20 +97665,6 @@
    "notes": "ประทับตรา RCS",
    "shift": "บ่าย",
    "submitted": "46381.5591319444"
-  },
-  {
-   "id": "7157",
-   "date": "2026-12-25",
-   "dept": "Procurement",
-   "requester": "uraiwan",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "P mint",
-   "contact_phone": "-",
-   "notes": "cash advane",
-   "shift": "บ่าย",
-   "submitted": "46381.5609722222"
   },
   {
    "id": "7157",
