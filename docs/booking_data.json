@@ -1,6 +1,6 @@
 {
- "generated_at": "25/12/2026 13:35 น.",
- "count": 6978,
+ "generated_at": "25/12/2026 13:46 น.",
+ "count": 6981,
  "records": [
   {
    "id": "1",
@@ -97693,6 +97693,48 @@
    "notes": "cash advane",
    "shift": "บ่าย",
    "submitted": "46381.5609722222"
+  },
+  {
+   "id": "7158",
+   "date": "2026-12-25",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Mint BACF",
+   "contact_phone": "-",
+   "notes": "ใบเสร็จรับเงิน mmpz",
+   "shift": "บ่าย",
+   "submitted": "46381.5668171296"
+  },
+  {
+   "id": "7159",
+   "date": "2026-12-25",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ลักษณ์",
+   "contact_phone": "-",
+   "notes": "เอกสาร K.KV",
+   "shift": "บ่าย",
+   "submitted": "46381.570474537"
+  },
+  {
+   "id": "7160",
+   "date": "2026-12-25",
+   "dept": "Project Development",
+   "requester": "DOm",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ลักษณ์",
+   "contact_phone": "-",
+   "notes": "เอกสาร K.KV",
+   "shift": "บ่าย",
+   "submitted": "46381.5708449074"
   }
  ]
 }
