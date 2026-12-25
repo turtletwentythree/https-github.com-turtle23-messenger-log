@@ -1,6 +1,6 @@
 {
- "generated_at": "25/12/2026 10:39 น.",
- "count": 6962,
+ "generated_at": "25/12/2026 11:06 น.",
+ "count": 6967,
  "records": [
   {
    "id": "1",
@@ -97469,6 +97469,76 @@
    "notes": "non po 5 ฉบับ",
    "shift": "เช้า",
    "submitted": "46381.4419097222"
+  },
+  {
+   "id": "7143",
+   "date": "2026-12-25",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.อ้อม",
+   "contact_phone": "-",
+   "notes": "non po กฟน MPZ",
+   "shift": "เช้า",
+   "submitted": "46381.4422800926"
+  },
+  {
+   "id": "7144",
+   "date": "2026-12-25",
+   "dept": "Accounting",
+   "requester": "ฟิวส์",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "k.natcha",
+   "contact_phone": "-",
+   "notes": "เอกสารเชฟลงนาม",
+   "shift": "บ่าย",
+   "submitted": "46381.4576041667"
+  },
+  {
+   "id": "7145",
+   "date": "2026-12-25",
+   "dept": "Accounting",
+   "requester": "Achi",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Kronos (Sushi Saryu)",
+   "contact": "K.mook",
+   "contact_phone": "-",
+   "notes": "SCB ใบกำกับภาษี และ voucher P โบ",
+   "shift": "บ่าย",
+   "submitted": "46381.4581712963"
+  },
+  {
+   "id": "7146",
+   "date": "2026-12-25",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Alpea",
+   "contact": "K.บุษยา",
+   "contact_phone": "-",
+   "notes": "เอกสารสัญญา",
+   "shift": "บ่าย",
+   "submitted": "46381.4589699074"
+  },
+  {
+   "id": "7147",
+   "date": "2026-12-25",
+   "dept": "Accounting",
+   "requester": "ฟิวส์",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "ตั้งฮั่วปัก",
+   "contact": "K.ดวงใจ",
+   "contact_phone": "-",
+   "notes": "ใบเสร็จค่าน้ำไฟ",
+   "shift": "บ่าย",
+   "submitted": "46381.4602083333"
   }
  ]
 }
