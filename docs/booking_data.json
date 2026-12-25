@@ -1,6 +1,6 @@
 {
- "generated_at": "25/12/2026 10:26 น.",
- "count": 6961,
+ "generated_at": "25/12/2026 10:38 น.",
+ "count": 6962,
  "records": [
   {
    "id": "1",
@@ -97443,18 +97443,32 @@
    "submitted": "46381.4275578704"
   },
   {
-   "id": "7140",
+   "id": "7141",
    "date": "2026-12-25",
-   "dept": "Marketing",
-   "requester": "Pap",
-   "phone": "0992563655",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "ข",
    "task": "ส่งเอกสาร",
-   "loc": "Others",
-   "contact": "นุ๊ก",
-   "contact_phone": "0990146519",
-   "notes": "ส่งสติ",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "ตารางแม่บ้าน",
    "shift": "เช้า",
-   "submitted": "46381.4261805556"
+   "submitted": "46381.4353472222"
+  },
+  {
+   "id": "7142",
+   "date": "2026-12-25",
+   "dept": "Executive",
+   "requester": "โอม",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P kok0",
+   "contact_phone": "-",
+   "notes": "non po 5 ฉบับ",
+   "shift": "เช้า",
+   "submitted": "46381.4419097222"
   }
  ]
 }
