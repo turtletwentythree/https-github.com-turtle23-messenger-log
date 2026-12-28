@@ -1,6 +1,6 @@
 {
- "generated_at": "28/12/2026 14:42 น.",
- "count": 6996,
+ "generated_at": "28/12/2026 14:52 น.",
+ "count": 6997,
  "records": [
   {
    "id": "1",
@@ -97945,6 +97945,20 @@
    "notes": "ส่งเอกสาร reimbusement",
    "shift": "บ่าย",
    "submitted": "46384.6115509259"
+  },
+  {
+   "id": "7177",
+   "date": "2026-12-28",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "k.koko",
+   "contact_phone": "-",
+   "notes": "Clear Cash Advance Voucher 2212-004 Voucher 2212-005",
+   "shift": "บ่าย",
+   "submitted": "46384.4139583333"
   }
  ]
 }
