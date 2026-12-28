@@ -1,6 +1,6 @@
 {
- "generated_at": "28/12/2026 13:26 น.",
- "count": 6989,
+ "generated_at": "28/12/2026 14:10 น.",
+ "count": 6993,
  "records": [
   {
    "id": "1",
@@ -97847,6 +97847,62 @@
    "notes": "บิลหน้าร้านร้อยชักสาม 20,23,24/12/69",
    "shift": "เช้า",
    "submitted": "46384.4203703704"
+  },
+  {
+   "id": "7170",
+   "date": "2026-12-28",
+   "dept": "IT",
+   "requester": "BOSS",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K/\\.หญิง BCAF",
+   "contact_phone": "-",
+   "notes": "reim RCS Printer",
+   "shift": "เช้า",
+   "submitted": "46384.4256134259"
+  },
+  {
+   "id": "7171",
+   "date": "2026-12-28",
+   "dept": "Marketing",
+   "requester": "Sastra Sangain",
+   "phone": "0855979993",
+   "task": "รับของมาที่ออฟฟิศ",
+   "loc": "Lawoi",
+   "contact": "เชฟใหม่",
+   "contact_phone": "0931316688",
+   "notes": "ถุงผ้าดำกล่องสีเหลือข้างในเป็น sample หนังสีแดง",
+   "shift": "บ่าย",
+   "submitted": "46380.6471180556"
+  },
+  {
+   "id": "7172",
+   "date": "2026-12-28",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "021808975",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46384.5834722222"
+  },
+  {
+   "id": "7173",
+   "date": "2026-12-28",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46384.4569907407"
   }
  ]
 }
