@@ -1,6 +1,6 @@
 {
- "generated_at": "29/12/2026 13:42 น.",
- "count": 7014,
+ "generated_at": "29/12/2026 14:24 น.",
+ "count": 7018,
  "records": [
   {
    "id": "1",
@@ -97989,6 +97989,20 @@
    "submitted": "46384.6251736111"
   },
   {
+   "id": "7186",
+   "date": "2026-12-28",
+   "dept": "Operation",
+   "requester": "Lyn",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "Nin",
+   "contact_phone": "-",
+   "notes": "บิลใบเสร็จ และ เอกสารสำคัญของคุณหมอเอ๋",
+   "shift": "บ่าย",
+   "submitted": "46385.4701157407"
+  },
+  {
    "id": "7180",
    "date": "2026-12-29",
    "dept": "Procurement",
@@ -98073,20 +98087,6 @@
    "submitted": "46385.4217939815"
   },
   {
-   "id": "7186",
-   "date": "2026-12-28",
-   "dept": "Operation",
-   "requester": "Lyn",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "Capricci เย็นอากาศ 1",
-   "contact": "Nin",
-   "contact_phone": "-",
-   "notes": "บิลใบเสร็จ และ เอกสารสำคัญของคุณหมอเอ๋",
-   "shift": "บ่าย",
-   "submitted": "46385.4701157407"
-  },
-  {
    "id": "7187",
    "date": "2026-12-29",
    "dept": "Marketing",
@@ -98143,6 +98143,34 @@
    "submitted": "46385.497025463"
   },
   {
+   "id": "7193",
+   "date": "2026-12-29",
+   "dept": "Legal",
+   "requester": "เกรซ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เพื่อน Legal",
+   "contact_phone": "-",
+   "notes": "เอกสารส่งคืน",
+   "shift": "บ่าย",
+   "submitted": "46385.498599537"
+  },
+  {
+   "id": "7194",
+   "date": "2026-12-29",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "เอกสาร",
+   "shift": "บ่าย",
+   "submitted": "46385.4989236111"
+  },
+  {
    "id": "7191",
    "date": "2026-12-30",
    "dept": "Human Resources",
@@ -98171,32 +98199,60 @@
    "submitted": "46385.4978819444"
   },
   {
-   "id": "7193",
+   "id": "7195",
    "date": "2026-12-29",
-   "dept": "Legal",
-   "requester": "เกรซ",
+   "dept": "Operation",
+   "requester": "LYn",
    "phone": "-",
    "task": "ส่งเอกสาร",
-   "loc": "BTSV Fl.G",
-   "contact": "K.เพื่อน Legal",
+   "loc": "Capricci เย็นอากาศ 1",
+   "contact": "K.valet",
    "contact_phone": "-",
-   "notes": "เอกสารส่งคืน",
+   "notes": "เอกสารทำฟัน",
    "shift": "บ่าย",
-   "submitted": "46385.498599537"
+   "submitted": "46385.5696527778"
   },
   {
-   "id": "7194",
+   "id": "7196",
    "date": "2026-12-29",
-   "dept": "Finance",
-   "requester": "AB",
+   "dept": "Operation",
+   "requester": "Lyn",
    "phone": "-",
    "task": "ส่งเอกสาร",
    "loc": "BTSV Fl.G",
-   "contact": "P koko",
+   "contact": "K.นิล",
    "contact_phone": "-",
-   "notes": "เอกสาร",
+   "notes": "ม้วนบิล 2 ม้วน",
    "shift": "บ่าย",
-   "submitted": "46385.4989236111"
+   "submitted": "46385.5730208333"
+  },
+  {
+   "id": "7197",
+   "date": "2026-12-29",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "021808975",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "พี่โก้",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46385.5977314815"
+  },
+  {
+   "id": "7198",
+   "date": "2026-12-29",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "021808975",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K'นุ่น BACF",
+   "contact_phone": "-",
+   "notes": "",
+   "shift": "บ่าย",
+   "submitted": "46385.5983564815"
   }
  ]
 }
