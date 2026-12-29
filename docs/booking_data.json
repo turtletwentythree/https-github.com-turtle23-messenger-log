@@ -1,6 +1,6 @@
 {
- "generated_at": "29/12/2026 08:01 น.",
- "count": 6999,
+ "generated_at": "29/12/2026 10:08 น.",
+ "count": 7005,
  "records": [
   {
    "id": "1",
@@ -97987,6 +97987,90 @@
    "notes": "non po",
    "shift": "บ่าย",
    "submitted": "46384.6251736111"
+  },
+  {
+   "id": "7180",
+   "date": "2026-12-29",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ โก้",
+   "contact_phone": "02-080 1000 # 2255",
+   "notes": "Non-PO Meta Platform -T5",
+   "shift": "เช้า",
+   "submitted": "46385.3392708333"
+  },
+  {
+   "id": "7181",
+   "date": "2026-12-29",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ อชิ",
+   "contact_phone": "02-080 1000 #2286",
+   "notes": "Inv Kinn 1",
+   "shift": "เช้า",
+   "submitted": "46385.3551851852"
+  },
+  {
+   "id": "7182",
+   "date": "2026-12-29",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ เอิร์ธ",
+   "contact_phone": "02-080 1000 #2296",
+   "notes": "Inv TTH",
+   "shift": "เช้า",
+   "submitted": "46385.3675115741"
+  },
+  {
+   "id": "7183",
+   "date": "2026-12-29",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ Few",
+   "contact_phone": "02-080 1000 #2263",
+   "notes": "สรุปใบสั่งซื้อสินค้า",
+   "shift": "เช้า",
+   "submitted": "46385.3708333333"
+  },
+  {
+   "id": "7184",
+   "date": "2026-12-29",
+   "dept": "Operation",
+   "requester": "K.nna t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.Ying",
+   "contact_phone": "-",
+   "notes": "reim RCS",
+   "shift": "เช้า",
+   "submitted": "46385.4213888889"
+  },
+  {
+   "id": "7185",
+   "date": "2026-12-29",
+   "dept": "Procurement",
+   "requester": "จัดซื้อ",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "P koko",
+   "contact_phone": "-",
+   "notes": "INV GR",
+   "shift": "เช้า",
+   "submitted": "46385.4217939815"
   }
  ]
 }
