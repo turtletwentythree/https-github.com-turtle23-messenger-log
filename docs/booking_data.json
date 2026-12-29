@@ -1,6 +1,6 @@
 {
- "generated_at": "29/12/2026 14:30 น.",
- "count": 7018,
+ "generated_at": "29/12/2026 23:29 น.",
+ "count": 7017,
  "records": [
   {
    "id": "1",
@@ -98116,7 +98116,7 @@
   },
   {
    "id": "7189",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dept": "Legal",
    "requester": "เกรซ",
    "phone": "-",
@@ -98127,20 +98127,6 @@
    "notes": "เอกสารเชฟ ฟิลิป",
    "shift": "บ่าย",
    "submitted": "46385.4956018519"
-  },
-  {
-   "id": "7190",
-   "date": "2026-12-29",
-   "dept": "Human Resources",
-   "requester": "Pattiya H.",
-   "phone": "-",
-   "task": "ส่งเอกสาร",
-   "loc": "Alpea",
-   "contact": "K. Natcha",
-   "contact_phone": "-",
-   "notes": "",
-   "shift": "บ่าย",
-   "submitted": "46385.497025463"
   },
   {
    "id": "7193",
