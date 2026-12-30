@@ -1,6 +1,6 @@
 {
- "generated_at": "30/12/2026 10:39 น.",
- "count": 7022,
+ "generated_at": "30/12/2026 11:03 น.",
+ "count": 7025,
  "records": [
   {
    "id": "1",
@@ -98309,6 +98309,48 @@
    "notes": "",
    "shift": "เช้า",
    "submitted": "46386.4390393519"
+  },
+  {
+   "id": "7204",
+   "date": "2026-12-30",
+   "dept": "Operation",
+   "requester": "k.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying",
+   "contact_phone": "-",
+   "notes": "RCS reim",
+   "shift": "เช้า",
+   "submitted": "46385.5742592593"
+  },
+  {
+   "id": "7205",
+   "date": "2026-12-30",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ Few",
+   "contact_phone": "02-080 1000 #2263",
+   "notes": "Inv. Alpea",
+   "shift": "เช้า",
+   "submitted": "46386.4589814815"
+  },
+  {
+   "id": "7206",
+   "date": "2026-12-30",
+   "dept": "Procurement",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ ณัชชา",
+   "contact_phone": "02-180 8974",
+   "notes": "สรุปใบสั่งซื้อ",
+   "shift": "บ่าย",
+   "submitted": "46386.4595601852"
   }
  ]
 }
