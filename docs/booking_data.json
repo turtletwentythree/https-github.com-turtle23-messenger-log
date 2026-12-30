@@ -1,6 +1,6 @@
 {
- "generated_at": "30/12/2026 14:15 น.",
- "count": 7025,
+ "generated_at": "30/12/2026 14:22 น.",
+ "count": 7028,
  "records": [
   {
    "id": "1",
@@ -98351,6 +98351,48 @@
    "notes": "สรุปใบสั่งซื้อ",
    "shift": "บ่าย",
    "submitted": "46386.4595601852"
+  },
+  {
+   "id": "7207",
+   "date": "2026-12-30",
+   "dept": "Legal",
+   "requester": "JC",
+   "phone": "02-180 8974",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "คุณ โก้",
+   "contact_phone": "02-080 1000 #2255",
+   "notes": "Non PO-T23 Visa & Workpermit",
+   "shift": "บ่าย",
+   "submitted": "46386.5684027778"
+  },
+  {
+   "id": "7208",
+   "date": "2026-12-30",
+   "dept": "Operation",
+   "requester": "K.nan t23",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.ying",
+   "contact_phone": "-",
+   "notes": "petty cash ktt reim rcs",
+   "shift": "บ่าย",
+   "submitted": "46386.4594097222"
+  },
+  {
+   "id": "7209",
+   "date": "2026-12-30",
+   "dept": "Finance",
+   "requester": "AB",
+   "phone": "-",
+   "task": "ส่งเอกสาร",
+   "loc": "BTSV Fl.G",
+   "contact": "K.เปิ้ล",
+   "contact_phone": "-",
+   "notes": "cash voucher",
+   "shift": "บ่าย",
+   "submitted": "46386.5730671296"
   }
  ]
 }
